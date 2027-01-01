@@ -25,7 +25,7 @@ export default function LandingFooter() {
         <Box
           sx={{
             display: "grid",
-            gridTemplateColumns: { xs: "1fr", sm: "1.5fr 1fr 1fr" },
+            gridTemplateColumns: { xs: "1fr", sm: "1fr 1fr", md: "1.6fr 1fr 1fr 1.2fr" },
             gap: { xs: 4, md: 6 },
             mb: 6,
           }}
@@ -185,6 +185,46 @@ export default function LandingFooter() {
                 Privacy Policy
               </Link>
             </Box>
+          </Box>
+
+          {/* Registered Enterprise Column */}
+          <Box>
+            <h4
+              style={{
+                fontSize: "0.85rem",
+                fontWeight: 700,
+                letterSpacing: "0.08em",
+                textTransform: "uppercase",
+                color: "#111827",
+                marginBottom: "16px",
+              }}
+            >
+              Registered Enterprise
+            </h4>
+            <address
+              style={{
+                fontStyle: "normal",
+                fontSize: "0.88rem",
+                lineHeight: 1.6,
+                color: "#526072",
+                display: "flex",
+                flexDirection: "column",
+                gap: "12px",
+              }}
+            >
+              <strong style={{ color: "#1f2937" }}>PropertyFlow</strong>
+              <span>
+                Park View Apartment Phase - 1,
+                <br />
+                Gandhi Nagar, Ghaziabad
+              </span>
+              <a
+                href="tel:+919650856160"
+                style={{ color: "#047857", textDecoration: "none" }}
+              >
+                +91 96508 56160
+              </a>
+            </address>
           </Box>
         </Box>
 
