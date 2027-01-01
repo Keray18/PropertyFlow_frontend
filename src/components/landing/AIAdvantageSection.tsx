@@ -29,12 +29,12 @@ export default function AIAdvantageSection() {
     {
       aspect: "Lead Prioritization & Context",
       basic: "Dumps raw chat notifications without structured data or qualification intent.",
-      propflow: "Extracts budget, configuration, timeline, and urgency into structured CRM leads with visit alerts.",
+      propflow: "Extracts budget, configuration, timeline, and urgency into structured CRM leads with visit requests flagged.",
     },
     {
-      aspect: "Dealer Intervention & Control",
+      aspect: "Handover to You",
       basic: "All-or-nothing bots that lock you out or annoy buyers with robotic loops.",
-      propflow: "Seamless dual-mode: monitor live conversations and jump in directly whenever you choose.",
+      propflow: "When a buyer asks for a visit or a call, the bot stops and the lead is marked for you.",
     },
   ];
 
@@ -71,12 +71,12 @@ export default function AIAdvantageSection() {
           <Box
             sx={{
               background:
-                "linear-gradient(135deg, rgba(14, 22, 36, 0.9) 0%, rgba(10, 16, 26, 0.95) 100%)",
+                "linear-gradient(135deg, rgba(255, 253, 249, 0.9) 0%, rgba(255, 253, 249, 0.95) 100%)",
               border: "1px solid rgba(16, 185, 129, 0.25)",
               borderRadius: "16px",
               p: { xs: 3, md: 4.5 },
               mb: 5,
-              boxShadow: "0 20px 40px rgba(0, 0, 0, 0.4)",
+              boxShadow: "0 20px 40px rgba(120, 83, 40, 0.072)",
             }}
           >
             <Box
@@ -94,7 +94,7 @@ export default function AIAdvantageSection() {
                     display: "inline-flex",
                     alignItems: "center",
                     gap: 1,
-                    color: "#34d399",
+                    color: "#047857",
                     fontSize: "0.82rem",
                     fontWeight: 700,
                     textTransform: "uppercase",
@@ -108,7 +108,7 @@ export default function AIAdvantageSection() {
                   style={{
                     fontSize: "1.45rem",
                     fontWeight: 700,
-                    color: "#ffffff",
+                    color: "#111827",
                     marginBottom: "12px",
                     lineHeight: 1.3,
                   }}
@@ -120,7 +120,7 @@ export default function AIAdvantageSection() {
                 <p
                   style={{
                     fontSize: "0.92rem",
-                    color: "#94a3b8",
+                    color: "#526072",
                     lineHeight: 1.65,
                     margin: 0,
                   }}
@@ -140,8 +140,8 @@ export default function AIAdvantageSection() {
                   sx={{
                     p: 2.2,
                     borderRadius: "10px",
-                    background: "rgba(255, 255, 255, 0.03)",
-                    border: "1px solid rgba(255, 255, 255, 0.08)",
+                    background: "rgba(120, 83, 40, 0.03)",
+                    border: "1px solid rgba(120, 83, 40, 0.08)",
                     display: "flex",
                     alignItems: "flex-start",
                     gap: 1.8,
@@ -156,7 +156,7 @@ export default function AIAdvantageSection() {
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
-                      color: "#38bdf8",
+                      color: "#0369a1",
                       flexShrink: 0,
                     }}
                   >
@@ -167,7 +167,7 @@ export default function AIAdvantageSection() {
                       style={{
                         fontSize: "0.98rem",
                         fontWeight: 700,
-                        color: "#ffffff",
+                        color: "#111827",
                         margin: "0 0 4px 0",
                       }}
                     >
@@ -176,7 +176,7 @@ export default function AIAdvantageSection() {
                     <p
                       style={{
                         fontSize: "0.82rem",
-                        color: "#94a3b8",
+                        color: "#526072",
                         margin: 0,
                         lineHeight: 1.5,
                       }}
@@ -207,7 +207,7 @@ export default function AIAdvantageSection() {
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
-                      color: "#34d399",
+                      color: "#047857",
                       flexShrink: 0,
                     }}
                   >
@@ -218,7 +218,7 @@ export default function AIAdvantageSection() {
                       style={{
                         fontSize: "0.98rem",
                         fontWeight: 700,
-                        color: "#ffffff",
+                        color: "#111827",
                         margin: "0 0 4px 0",
                       }}
                     >
@@ -227,7 +227,7 @@ export default function AIAdvantageSection() {
                     <p
                       style={{
                         fontSize: "0.82rem",
-                        color: "#94a3b8",
+                        color: "#526072",
                         margin: 0,
                         lineHeight: 1.5,
                       }}
@@ -257,20 +257,20 @@ export default function AIAdvantageSection() {
               sx={{
                 display: "grid",
                 gridTemplateColumns: { xs: "1fr", md: "1.2fr 1.4fr 1.4fr" },
-                borderBottom: "1px solid rgba(255, 255, 255, 0.08)",
-                background: "rgba(255, 255, 255, 0.02)",
+                borderBottom: "1px solid rgba(120, 83, 40, 0.08)",
+                background: "rgba(120, 83, 40, 0.02)",
                 p: { xs: 2, md: 3 },
                 fontWeight: 700,
               }}
             >
-              <Box sx={{ display: { xs: "none", md: "block" }, color: "#94a3b8", fontSize: "0.85rem" }}>
+              <Box sx={{ display: { xs: "none", md: "block" }, color: "#526072", fontSize: "0.85rem" }}>
                 CAPABILITY
               </Box>
               <Box sx={{ color: "#ef4444", fontSize: "0.88rem", display: "flex", alignItems: "center", gap: 1 }}>
                 <CloseIcon sx={{ fontSize: 16 }} />
                 <span>Basic Auto-Reply / Dumb Bot</span>
               </Box>
-              <Box sx={{ color: "#34d399", fontSize: "0.88rem", display: "flex", alignItems: "center", gap: 1, mt: { xs: 1, md: 0 } }}>
+              <Box sx={{ color: "#047857", fontSize: "0.88rem", display: "flex", alignItems: "center", gap: 1, mt: { xs: 1, md: 0 } }}>
                 <CheckIcon sx={{ fontSize: 16 }} />
                 <span>PropFlow AI Sales Assistant</span>
               </Box>
@@ -286,23 +286,23 @@ export default function AIAdvantageSection() {
                   p: { xs: 2.5, md: 3 },
                   borderBottom:
                     idx < comparisonRows.length - 1
-                      ? "1px solid rgba(255, 255, 255, 0.04)"
+                      ? "1px solid rgba(120, 83, 40, 0.04)"
                       : "none",
                   gap: { xs: 1.5, md: 2 },
                   "&:hover": {
-                    background: "rgba(255, 255, 255, 0.015)",
+                    background: "rgba(120, 83, 40, 0.015)",
                   },
                 }}
               >
-                <div style={{ fontWeight: 600, color: "#ffffff", fontSize: "0.92rem" }}>
+                <div style={{ fontWeight: 600, color: "#111827", fontSize: "0.92rem" }}>
                   {row.aspect}
                 </div>
-                <div style={{ color: "#94a3b8", fontSize: "0.86rem", lineHeight: 1.55 }}>
-                  <span style={{ display: "inline-block", color: "#f87171", marginRight: "6px" }}>✕</span>
+                <div style={{ color: "#526072", fontSize: "0.86rem", lineHeight: 1.55 }}>
+                  <span style={{ display: "inline-block", color: "#dc2626", marginRight: "6px" }}>✕</span>
                   {row.basic}
                 </div>
-                <div style={{ color: "#e2e8f0", fontSize: "0.86rem", lineHeight: 1.55 }}>
-                  <span style={{ display: "inline-block", color: "#34d399", marginRight: "6px" }}>✓</span>
+                <div style={{ color: "#334155", fontSize: "0.86rem", lineHeight: 1.55 }}>
+                  <span style={{ display: "inline-block", color: "#047857", marginRight: "6px" }}>✓</span>
                   {row.propflow}
                 </div>
               </Box>

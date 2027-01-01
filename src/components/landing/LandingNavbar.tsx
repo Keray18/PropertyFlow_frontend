@@ -44,10 +44,10 @@ export default function LandingNavbar() {
         display: "flex",
         alignItems: "center",
         transition: "all 0.25s ease-in-out",
-        backgroundColor: scrolled ? "rgba(6, 10, 16, 0.88)" : "transparent",
+        backgroundColor: scrolled ? "rgba(255, 253, 249, 0.88)" : "transparent",
         backdropFilter: scrolled ? "blur(14px)" : "none",
         borderBottom: scrolled
-          ? "1px solid rgba(255, 255, 255, 0.08)"
+          ? "1px solid rgba(120, 83, 40, 0.08)"
           : "1px solid transparent",
         px: { xs: 2.5, md: 4 },
       }}
@@ -94,17 +94,17 @@ export default function LandingNavbar() {
                   fontSize: "1.28rem",
                   fontWeight: 800,
                   letterSpacing: "-0.03em",
-                  color: "#f8fafc",
+                  color: "#1f2937",
                 }}
               >
-                Prop<span style={{ color: "#34d399" }}>Flow</span>
+                Prop<span style={{ color: "#047857" }}>Flow</span>
               </span>
               <span
                 style={{
                   fontSize: "0.68rem",
                   fontWeight: 700,
                   letterSpacing: "0.06em",
-                  color: "#10b981",
+                  color: "#047857",
                   background: "rgba(16, 185, 129, 0.12)",
                   border: "1px solid rgba(16, 185, 129, 0.3)",
                   padding: "1px 6px",
@@ -132,14 +132,14 @@ export default function LandingNavbar() {
               key={link.label}
               href={link.href}
               style={{
-                color: "#94a3b8",
+                color: "#526072",
                 fontSize: "0.92rem",
                 fontWeight: 500,
                 textDecoration: "none",
                 transition: "color 0.18s ease",
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.color = "#ffffff")}
-              onMouseLeave={(e) => (e.currentTarget.style.color = "#94a3b8")}
+              onMouseEnter={(e) => (e.currentTarget.style.color = "#111827")}
+              onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
             >
               {link.label}
             </a>
@@ -157,7 +157,7 @@ export default function LandingNavbar() {
           <Link
             href="/login"
             style={{
-              color: "#e2e8f0",
+              color: "#334155",
               fontSize: "0.92rem",
               fontWeight: 500,
               textDecoration: "none",
@@ -182,7 +182,7 @@ export default function LandingNavbar() {
         <IconButton
           sx={{
             display: { xs: "flex", md: "none" },
-            color: "#e2e8f0",
+            color: "#334155",
           }}
           onClick={() => setMobileOpen(true)}
           aria-label="Open Navigation Menu"
@@ -198,8 +198,8 @@ export default function LandingNavbar() {
           sx={{
             "& .MuiDrawer-paper": {
               width: "280px",
-              backgroundColor: "#080e18",
-              borderLeft: "1px solid rgba(255, 255, 255, 0.1)",
+              backgroundColor: "#fffaf3",
+              borderLeft: "1px solid rgba(120, 83, 40, 0.1)",
               p: 3,
               display: "flex",
               flexDirection: "column",
@@ -235,15 +235,15 @@ export default function LandingNavbar() {
                   style={{
                     fontSize: "1.15rem",
                     fontWeight: 700,
-                    color: "#ffffff",
+                    color: "#111827",
                   }}
                 >
-                  Prop<span style={{ color: "#34d399" }}>Flow</span>
+                  Prop<span style={{ color: "#047857" }}>Flow</span>
                 </span>
               </Box>
               <IconButton
                 onClick={() => setMobileOpen(false)}
-                sx={{ color: "#94a3b8" }}
+                sx={{ color: "#526072" }}
                 aria-label="Close Navigation Menu"
               >
                 <CloseIcon />
@@ -260,7 +260,7 @@ export default function LandingNavbar() {
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
                   style={{
-                    color: "#e2e8f0",
+                    color: "#334155",
                     fontSize: "1.05rem",
                     fontWeight: 500,
                     textDecoration: "none",
@@ -280,14 +280,14 @@ export default function LandingNavbar() {
               variant="outlined"
               fullWidth
               sx={{
-                color: "#e2e8f0",
-                borderColor: "rgba(255, 255, 255, 0.15)",
+                color: "#334155",
+                borderColor: "rgba(120, 83, 40, 0.15)",
                 textTransform: "none",
                 fontWeight: 600,
                 py: 1.2,
                 "&:hover": {
-                  borderColor: "rgba(255, 255, 255, 0.3)",
-                  backgroundColor: "rgba(255, 255, 255, 0.04)",
+                  borderColor: "rgba(120, 83, 40, 0.3)",
+                  backgroundColor: "rgba(120, 83, 40, 0.04)",
                 },
               }}
             >

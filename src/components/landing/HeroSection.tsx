@@ -11,7 +11,7 @@ import AutoAwesomeIcon from "@mui/icons-material/AutoAwesome";
 import TuneIcon from "@mui/icons-material/Tune";
 import Inventory2OutlinedIcon from "@mui/icons-material/Inventory2Outlined";
 import PersonOutlinedIcon from "@mui/icons-material/PersonOutlined";
-import VerifiedIcon from "@mui/icons-material/Verified";
+
 
 export default function HeroSection() {
   const [activeStep, setActiveStep] = useState<number>(0);
@@ -71,16 +71,16 @@ export default function HeroSection() {
           {/* Eyebrow */}
           <div className="pf-eyebrow">
             <span className="pf-eyebrow-dot" />
-            <span>THE NEXT ERA OF REAL ESTATE SALES</span>
+            <span>FOR DEALERS IN NOIDA, GURUGRAM, DELHI &amp; CHANDIGARH</span>
           </div>
 
           {/* Primary Headline */}
           <h1 className="pf-heading-xl">
-            Your WhatsApp.
+            Buyers are messaging.
             <br />
-            Your Properties.
+            You&apos;re on a site visit.
             <br />
-            <span className="pf-gradient-emerald">Your AI Sales Team.</span>
+            <span className="pf-gradient-emerald">Stop losing them.</span>
           </h1>
 
           {/* Supporting Text */}
@@ -88,10 +88,10 @@ export default function HeroSection() {
             className="pf-body-lead"
             style={{ margin: "0 auto 36px auto", textAlign: "center" }}
           >
-            PropFlow transforms your WhatsApp into an AI-powered property sales
-            assistant—engaging buyers, understanding their requirements,
-            matching your inventory, and helping you identify serious
-            opportunities.
+            A late reply can send your buyer to the next dealer. You&apos;ve
+            already paid for that enquiry. PropFlow answers on your WhatsApp,
+            asks what they need, sends matching properties from your own
+            listings and saves the lead.
           </p>
 
           {/* Action CTAs */}
@@ -110,16 +110,16 @@ export default function HeroSection() {
               className="pf-btn-primary"
               style={{ padding: "14px 32px", fontSize: "1rem" }}
             >
-              <span>Get Started</span>
+              <span>Stop Losing Leads</span>
               <ArrowForwardIcon sx={{ fontSize: 18 }} />
             </Link>
 
             <a
-              href="#platform"
+              href="#leak-check"
               className="pf-btn-secondary"
               style={{ padding: "14px 28px", fontSize: "1rem" }}
             >
-              <span>Explore the Platform</span>
+              <span>Check Your Lead Leak</span>
               <KeyboardArrowDownIcon sx={{ fontSize: 20 }} />
             </a>
           </Box>
@@ -132,8 +132,7 @@ export default function HeroSection() {
               fontWeight: 500,
             }}
           >
-            Built for real-estate professionals who want to work smarter and move
-            faster.
+            Lead kamaane mein paisa laga hai. Use haath se jaane mat dijiye.
           </p>
         </Box>
 
@@ -154,7 +153,7 @@ export default function HeroSection() {
                     style={{
                       fontSize: "0.95rem",
                       fontWeight: 700,
-                      color: "#e9edef",
+                      color: "#1f2937",
                       whiteSpace: "nowrap",
                       overflow: "hidden",
                       textOverflow: "ellipsis",
@@ -162,12 +161,12 @@ export default function HeroSection() {
                   >
                     Apex Realty
                   </span>
-                  <VerifiedIcon sx={{ fontSize: 15, color: "#10b981" }} />
+                  
                 </Box>
                 <span
                   style={{
                     fontSize: "0.72rem",
-                    color: "#25d366",
+                    color: "#128c7e",
                     display: "block",
                   }}
                 >
@@ -177,13 +176,13 @@ export default function HeroSection() {
               <span
                 style={{
                   fontSize: "0.68rem",
-                  color: "#94a3b8",
-                  background: "rgba(255, 255, 255, 0.05)",
+                  color: "#526072",
+                  background: "rgba(120, 83, 40, 0.05)",
                   padding: "3px 8px",
                   borderRadius: "4px",
                 }}
               >
-                Verified Business
+                Business Account
               </span>
             </Box>
 
@@ -206,7 +205,7 @@ export default function HeroSection() {
                   </p>
                   <div className="pf-wa-time">
                     <span>10:42 PM</span>
-                    <DoneAllIcon sx={{ fontSize: 13, color: "#53bdeb" }} />
+                    <DoneAllIcon sx={{ fontSize: 13, color: "#0284c7" }} />
                   </div>
                 </Box>
               )}
@@ -230,7 +229,7 @@ export default function HeroSection() {
                   </p>
                   <div className="pf-wa-time">
                     <span>10:43 PM</span>
-                    <DoneAllIcon sx={{ fontSize: 13, color: "#53bdeb" }} />
+                    <DoneAllIcon sx={{ fontSize: 13, color: "#0284c7" }} />
                   </div>
                 </Box>
               )}
@@ -254,7 +253,7 @@ export default function HeroSection() {
                         style={{
                           fontSize: "0.7rem",
                           fontWeight: 700,
-                          color: "#34d399",
+                          color: "#047857",
                           textTransform: "uppercase",
                           letterSpacing: "0.04em",
                         }}
@@ -264,7 +263,7 @@ export default function HeroSection() {
                       <h4
                         style={{
                           fontSize: "0.92rem",
-                          color: "#ffffff",
+                          color: "#111827",
                           fontWeight: 700,
                           margin: "2px 0 0 0",
                         }}
@@ -276,7 +275,7 @@ export default function HeroSection() {
                       style={{
                         fontSize: "0.92rem",
                         fontWeight: 800,
-                        color: "#ffffff",
+                        color: "#111827",
                       }}
                     >
                       ₹58.5 L
@@ -286,7 +285,7 @@ export default function HeroSection() {
                   <p
                     style={{
                       fontSize: "0.78rem",
-                      color: "#94a3b8",
+                      color: "#526072",
                       margin: "0 0 8px 0",
                     }}
                   >
@@ -300,16 +299,16 @@ export default function HeroSection() {
                       alignItems: "center",
                       justifyContent: "space-between",
                       pt: 1,
-                      borderTop: "1px solid rgba(255, 255, 255, 0.08)",
+                      borderTop: "1px solid rgba(120, 83, 40, 0.08)",
                     }}
                   >
-                    <span style={{ fontSize: "0.72rem", color: "#25d366" }}>
+                    <span style={{ fontSize: "0.72rem", color: "#128c7e" }}>
                       ✓ Verified in Dealer Inventory
                     </span>
                     <span
                       style={{
                         fontSize: "0.72rem",
-                        color: "#38bdf8",
+                        color: "#0369a1",
                         fontWeight: 600,
                       }}
                     >
@@ -327,7 +326,7 @@ export default function HeroSection() {
                   </p>
                   <div className="pf-wa-time">
                     <span>10:44 PM</span>
-                    <DoneAllIcon sx={{ fontSize: 13, color: "#53bdeb" }} />
+                    <DoneAllIcon sx={{ fontSize: 13, color: "#0284c7" }} />
                   </div>
                 </Box>
               )}
@@ -352,7 +351,7 @@ export default function HeroSection() {
                   style={{
                     fontSize: "0.85rem",
                     fontWeight: 700,
-                    color: "#f8fafc",
+                    color: "#1f2937",
                     letterSpacing: "-0.01em",
                   }}
                 >
@@ -385,14 +384,14 @@ export default function HeroSection() {
                       background:
                         activeStep === step.id
                           ? "rgba(16, 185, 129, 0.15)"
-                          : "rgba(255, 255, 255, 0.03)",
+                          : "rgba(120, 83, 40, 0.03)",
                       border:
                         activeStep === step.id
                           ? "1px solid rgba(16, 185, 129, 0.4)"
-                          : "1px solid rgba(255, 255, 255, 0.06)",
+                          : "1px solid rgba(120, 83, 40, 0.06)",
                       borderRadius: "8px",
                       padding: "8px 6px",
-                      color: activeStep === step.id ? "#34d399" : "#94a3b8",
+                      color: activeStep === step.id ? "#047857" : "#526072",
                       cursor: "pointer",
                       textAlign: "center",
                       transition: "all 0.2s ease",
@@ -427,7 +426,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.76rem",
-                        color: "#94a3b8",
+                        color: "#526072",
                         textTransform: "uppercase",
                         fontWeight: 600,
                       }}
@@ -442,7 +441,7 @@ export default function HeroSection() {
                     style={{
                       fontSize: "0.88rem",
                       fontWeight: 600,
-                      color: "#f8fafc",
+                      color: "#1f2937",
                       margin: 0,
                     }}
                   >
@@ -465,23 +464,23 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.76rem",
-                        color: "#94a3b8",
+                        color: "#526072",
                         textTransform: "uppercase",
                         fontWeight: 600,
                       }}
                     >
                       Buyer Requirements Extracted
                     </span>
-                    <TuneIcon sx={{ fontSize: 16, color: "#10b981" }} />
+                    <TuneIcon sx={{ fontSize: 16, color: "#047857" }} />
                   </Box>
                   <Box sx={{ display: "flex", flexWrap: "wrap", gap: 0.8 }}>
                     <span
                       style={{
                         fontSize: "0.75rem",
-                        background: "rgba(255, 255, 255, 0.06)",
+                        background: "rgba(120, 83, 40, 0.06)",
                         padding: "3px 8px",
                         borderRadius: "4px",
-                        color: "#e2e8f0",
+                        color: "#334155",
                       }}
                     >
                       📍 Sector 75, Noida
@@ -489,10 +488,10 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.75rem",
-                        background: "rgba(255, 255, 255, 0.06)",
+                        background: "rgba(120, 83, 40, 0.06)",
                         padding: "3px 8px",
                         borderRadius: "4px",
-                        color: "#e2e8f0",
+                        color: "#334155",
                       }}
                     >
                       🛏️ 2 BHK
@@ -500,10 +499,10 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.75rem",
-                        background: "rgba(255, 255, 255, 0.06)",
+                        background: "rgba(120, 83, 40, 0.06)",
                         padding: "3px 8px",
                         borderRadius: "4px",
-                        color: "#e2e8f0",
+                        color: "#334155",
                       }}
                     >
                       💰 Budget: ≤ ₹60 Lakh
@@ -511,10 +510,10 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.75rem",
-                        background: "rgba(255, 255, 255, 0.06)",
+                        background: "rgba(120, 83, 40, 0.06)",
                         padding: "3px 8px",
                         borderRadius: "4px",
-                        color: "#e2e8f0",
+                        color: "#334155",
                       }}
                     >
                       🔑 Ready to Move
@@ -537,7 +536,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.76rem",
-                        color: "#94a3b8",
+                        color: "#526072",
                         textTransform: "uppercase",
                         fontWeight: 600,
                       }}
@@ -547,7 +546,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.72rem",
-                        color: "#34d399",
+                        color: "#047857",
                         fontWeight: 700,
                       }}
                     >
@@ -557,7 +556,7 @@ export default function HeroSection() {
                   <p
                     style={{
                       fontSize: "0.82rem",
-                      color: "#94a3b8",
+                      color: "#526072",
                       margin: "0 0 6px 0",
                     }}
                   >
@@ -579,7 +578,7 @@ export default function HeroSection() {
                       style={{
                         fontSize: "0.78rem",
                         fontWeight: 600,
-                        color: "#ffffff",
+                        color: "#111827",
                       }}
                     >
                       Unit #B-1402 • Apex Elegance
@@ -587,7 +586,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.72rem",
-                        color: "#34d399",
+                        color: "#047857",
                         fontWeight: 700,
                       }}
                     >
@@ -611,7 +610,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.76rem",
-                        color: "#94a3b8",
+                        color: "#526072",
                         textTransform: "uppercase",
                         fontWeight: 600,
                       }}
@@ -621,7 +620,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.72rem",
-                        color: "#f59e0b",
+                        color: "#b45309",
                         background: "rgba(245, 158, 11, 0.12)",
                         padding: "2px 6px",
                         borderRadius: "4px",
@@ -634,7 +633,7 @@ export default function HeroSection() {
                   <p
                     style={{
                       fontSize: "0.84rem",
-                      color: "#e2e8f0",
+                      color: "#334155",
                       fontWeight: 600,
                       margin: 0,
                     }}
@@ -649,7 +648,7 @@ export default function HeroSection() {
                 sx={{
                   pt: 1.5,
                   mt: "auto",
-                  borderTop: "1px solid rgba(255, 255, 255, 0.06)",
+                  borderTop: "1px solid rgba(120, 83, 40, 0.06)",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "space-between",
@@ -667,7 +666,7 @@ export default function HeroSection() {
                 <span
                   style={{
                     fontSize: "0.7rem",
-                    color: "#94a3b8",
+                    color: "#526072",
                     fontWeight: 500,
                   }}
                 >

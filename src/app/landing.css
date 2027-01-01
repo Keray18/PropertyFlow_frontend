@@ -4,30 +4,30 @@
    ========================================================================== */
 
 :root {
-  --pf-bg-base: #060a10;
-  --pf-bg-subtle: #090f18;
-  --pf-bg-surface: #0e1624;
-  --pf-bg-card: #121c2d;
-  --pf-bg-card-hover: #17243a;
+  --pf-bg-base: #fffaf3;
+  --pf-bg-subtle: #fdf3e7;
+  --pf-bg-surface: #ffffff;
+  --pf-bg-card: #ffffff;
+  --pf-bg-card-hover: #fffdf9;
   
   --pf-emerald-primary: #10b981;
-  --pf-emerald-light: #34d399;
+  --pf-emerald-light: #047857;
   --pf-emerald-dark: #059669;
   --pf-teal-accent: #14b8a6;
-  --pf-whatsapp-green: #25d366;
+  --pf-whatsapp-green: #128c7e;
   
-  --pf-border-subtle: rgba(255, 255, 255, 0.07);
-  --pf-border-medium: rgba(255, 255, 255, 0.12);
+  --pf-border-subtle: rgba(120, 83, 40, 0.07);
+  --pf-border-medium: rgba(120, 83, 40, 0.12);
   --pf-border-emerald: rgba(16, 185, 129, 0.28);
   --pf-border-emerald-glow: rgba(16, 185, 129, 0.5);
 
-  --pf-text-primary: #f8fafc;
-  --pf-text-secondary: #94a3b8;
+  --pf-text-primary: #1f2937;
+  --pf-text-secondary: #526072;
   --pf-text-muted: #64748b;
-  --pf-text-emerald: #10b981;
+  --pf-text-emerald: #047857;
 
   --pf-glow-emerald: 0 0 35px rgba(16, 185, 129, 0.15);
-  --pf-glow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
+  --pf-glow-card: 0 10px 30px -10px rgba(120, 83, 40, 0.108);
   --pf-radius-sm: 8px;
   --pf-radius-md: 14px;
   --pf-radius-lg: 20px;
@@ -38,6 +38,7 @@
 
 /* Base resets & utilities for landing */
 .pf-landing-root {
+  color-scheme: light;
   background-color: var(--pf-bg-base);
   color: var(--pf-text-primary);
   font-family: inherit;
@@ -156,13 +157,13 @@
 }
 
 .pf-gradient-text {
-  background: linear-gradient(135deg, #ffffff 30%, #34d399 85%, #14b8a6 100%);
+  background: linear-gradient(135deg, #111827 30%, #047857 85%, #14b8a6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .pf-gradient-emerald {
-  background: linear-gradient(135deg, #10b981 0%, #34d399 50%, #2dd4bf 100%);
+  background: linear-gradient(135deg, #10b981 0%, #047857 50%, #0d9488 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -179,7 +180,7 @@
   font-size: 0.95rem;
   font-weight: 600;
   border-radius: var(--pf-radius-sm);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(120, 83, 40, 0.15);
   cursor: pointer;
   text-decoration: none;
   transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
@@ -187,7 +188,7 @@
 }
 
 .pf-btn-primary:hover {
-  background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+  background: linear-gradient(135deg, #047857 0%, #10b981 100%);
   box-shadow: 0 6px 24px rgba(16, 185, 129, 0.45);
   transform: translateY(-2px);
 }
@@ -198,7 +199,7 @@
   justify-content: center;
   gap: 10px;
   padding: 13px 24px;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(120, 83, 40, 0.04);
   color: var(--pf-text-primary) !important;
   font-size: 0.95rem;
   font-weight: 500;
@@ -211,9 +212,9 @@
 }
 
 .pf-btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(120, 83, 40, 0.08);
   border-color: var(--pf-border-medium);
-  color: #ffffff !important;
+  color: #111827 !important;
   transform: translateY(-1px);
 }
 
@@ -233,7 +234,7 @@
 }
 
 .pf-btn-ghost:hover {
-  color: #ffffff !important;
+  color: #111827 !important;
 }
 
 /* Card Containers */
@@ -271,23 +272,23 @@
 
 /* WhatsApp Mobile Preview */
 .pf-wa-window {
-  background: #0b141a;
+  background: #f3ede4;
   border-radius: var(--pf-radius-md);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(120, 83, 40, 0.1);
   overflow: hidden;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 20px 40px rgba(120, 83, 40, 0.126);
   display: flex;
   flex-direction: column;
   height: 100%;
 }
 
 .pf-wa-header {
-  background: #1f2c34;
+  background: #f7f3ed;
   padding: 12px 18px;
   display: flex;
   align-items: center;
   gap: 12px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(120, 83, 40, 0.05);
 }
 
 .pf-wa-avatar {
@@ -305,8 +306,8 @@
 
 .pf-wa-chatbody {
   padding: 18px;
-  background-color: #0b141a;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-color: #f3ede4;
+  background-image: radial-gradient(rgba(120, 83, 40, 0.03) 1px, transparent 1px);
   background-size: 16px 16px;
   display: flex;
   flex-direction: column;
@@ -326,21 +327,21 @@
 
 .pf-wa-msg-buyer {
   align-self: flex-start;
-  background: #202c33;
-  color: #e9edef;
+  background: #ffffff;
+  color: #1f2937;
   border-top-left-radius: 2px;
 }
 
 .pf-wa-msg-bot {
   align-self: flex-end;
-  background: #005c4b;
-  color: #e9edef;
+  background: #d9fdd3;
+  color: #1f2937;
   border-top-right-radius: 2px;
 }
 
 .pf-wa-time {
   font-size: 0.68rem;
-  color: rgba(233, 237, 239, 0.65);
+  color: rgba(31, 41, 55, 0.6);
   margin-top: 4px;
   text-align: right;
   display: flex;
@@ -350,8 +351,8 @@
 }
 
 .pf-wa-property-card {
-  background: #111b21;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #ffffff;
+  border: 1px solid rgba(120, 83, 40, 0.1);
   border-radius: 8px;
   padding: 12px;
   margin-top: 6px;
@@ -362,14 +363,14 @@
   background: var(--pf-bg-surface);
   border: 1px solid var(--pf-border-medium);
   border-radius: var(--pf-radius-md);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 20px 40px rgba(120, 83, 40, 0.126);
   display: flex;
   flex-direction: column;
   overflow: hidden;
 }
 
 .pf-engine-header {
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(120, 83, 40, 0.02);
   border-bottom: 1px solid var(--pf-border-subtle);
   padding: 14px 20px;
   display: flex;
@@ -393,7 +394,7 @@
 .pf-pipeline-step {
   padding: 14px 16px;
   border-radius: 10px;
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(120, 83, 40, 0.02);
   border: 1px solid var(--pf-border-subtle);
   margin-bottom: 10px;
   transition: all 0.2s ease;

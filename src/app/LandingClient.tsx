@@ -5,7 +5,9 @@ import "./landing.css";
 import {
   LandingNavbar,
   HeroSection,
+  LeakCalculatorSection,
   ProblemSection,
+
   HowItWorksSection,
   ProductSection,
   AIAdvantageSection,
@@ -23,6 +25,7 @@ export default function LandingClient() {
       <main>
         <HeroSection />
         <ProblemSection />
+        <LeakCalculatorSection />
         <HowItWorksSection />
         <ProductSection />
         <AIAdvantageSection />

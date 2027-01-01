@@ -89,11 +89,11 @@ export default function ProductSection() {
                     borderRadius: "8px",
                     background: isSelected
                       ? "rgba(16, 185, 129, 0.15)"
-                      : "rgba(255, 255, 255, 0.04)",
+                      : "rgba(120, 83, 40, 0.04)",
                     border: isSelected
                       ? "1px solid rgba(16, 185, 129, 0.4)"
-                      : "1px solid rgba(255, 255, 255, 0.08)",
-                    color: isSelected ? "#34d399" : "#94a3b8",
+                      : "1px solid rgba(120, 83, 40, 0.08)",
+                    color: isSelected ? "#047857" : "#526072",
                     fontSize: "0.9rem",
                     fontWeight: 600,
                     cursor: "pointer",
@@ -115,15 +115,15 @@ export default function ProductSection() {
               background: "var(--pf-bg-surface)",
               border: "1px solid var(--pf-border-subtle)",
               borderRadius: "16px",
-              boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.7)",
+              boxShadow: "0 25px 50px -12px rgba(120, 83, 40, 0.126)",
               overflow: "hidden",
             }}
           >
             {/* Top Workspace Header Bar */}
             <Box
               sx={{
-                background: "rgba(255, 255, 255, 0.02)",
-                borderBottom: "1px solid rgba(255, 255, 255, 0.08)",
+                background: "rgba(120, 83, 40, 0.02)",
+                borderBottom: "1px solid rgba(120, 83, 40, 0.08)",
                 px: 3,
                 py: 1.8,
                 display: "flex",
@@ -134,10 +134,10 @@ export default function ProductSection() {
               <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
                 <Box sx={{ display: "flex", gap: 0.8 }}>
                   <Box sx={{ width: 10, height: 10, borderRadius: "50%", bgcolor: "#ef4444" }} />
-                  <Box sx={{ width: 10, height: 10, borderRadius: "50%", bgcolor: "#f59e0b" }} />
+                  <Box sx={{ width: 10, height: 10, borderRadius: "50%", bgcolor: "#b45309" }} />
                   <Box sx={{ width: 10, height: 10, borderRadius: "50%", bgcolor: "#10b981" }} />
                 </Box>
-                <span style={{ fontSize: "0.82rem", color: "#94a3b8", fontWeight: 500 }}>
+                <span style={{ fontSize: "0.82rem", color: "#526072", fontWeight: 500 }}>
                   propflow.dealer.portal / workspace
                 </span>
               </Box>
@@ -145,7 +145,7 @@ export default function ProductSection() {
                 <span
                   style={{
                     fontSize: "0.75rem",
-                    color: "#10b981",
+                    color: "#047857",
                     background: "rgba(16, 185, 129, 0.1)",
                     border: "1px solid rgba(16, 185, 129, 0.3)",
                     padding: "2px 8px",
@@ -174,10 +174,10 @@ export default function ProductSection() {
                     }}
                   >
                     <div>
-                      <h3 style={{ fontSize: "1.2rem", fontWeight: 700, color: "#ffffff", margin: "0 0 4px 0" }}>
+                      <h3 style={{ fontSize: "1.2rem", fontWeight: 700, color: "#111827", margin: "0 0 4px 0" }}>
                         Dealer Inventory Catalog
                       </h3>
-                      <p style={{ fontSize: "0.84rem", color: "#94a3b8", margin: 0 }}>
+                      <p style={{ fontSize: "0.84rem", color: "#526072", margin: 0 }}>
                         38 Active Listings • 100% Private to your WhatsApp channel
                       </p>
                     </div>
@@ -185,9 +185,9 @@ export default function ProductSection() {
                       <span
                         style={{
                           fontSize: "0.8rem",
-                          color: "#cbd5e1",
-                          background: "rgba(255, 255, 255, 0.04)",
-                          border: "1px solid rgba(255, 255, 255, 0.08)",
+                          color: "#3f4b5c",
+                          background: "rgba(120, 83, 40, 0.04)",
+                          border: "1px solid rgba(120, 83, 40, 0.08)",
                           padding: "6px 12px",
                           borderRadius: "6px",
                         }}
@@ -215,7 +215,7 @@ export default function ProductSection() {
                         bhk: "3 BHK • 1,650 sq.ft",
                         price: "₹1.25 Crore",
                         status: "Under Offer",
-                        statusColor: "#f59e0b",
+                        statusColor: "#b45309",
                         badge: "High Demand",
                       },
                       {
@@ -231,8 +231,8 @@ export default function ProductSection() {
                       <Box
                         key={item.title}
                         sx={{
-                          background: "rgba(255, 255, 255, 0.02)",
-                          border: "1px solid rgba(255, 255, 255, 0.08)",
+                          background: "rgba(120, 83, 40, 0.02)",
+                          border: "1px solid rgba(120, 83, 40, 0.08)",
                           borderRadius: "10px",
                           p: 2.5,
                         }}
@@ -251,8 +251,8 @@ export default function ProductSection() {
                           <span
                             style={{
                               fontSize: "0.72rem",
-                              color: "#94a3b8",
-                              background: "rgba(255, 255, 255, 0.05)",
+                              color: "#526072",
+                              background: "rgba(120, 83, 40, 0.05)",
                               padding: "2px 6px",
                               borderRadius: "4px",
                             }}
@@ -260,13 +260,13 @@ export default function ProductSection() {
                             {item.badge}
                           </span>
                         </Box>
-                        <h4 style={{ fontSize: "1.05rem", fontWeight: 700, color: "#ffffff", margin: "4px 0" }}>
+                        <h4 style={{ fontSize: "1.05rem", fontWeight: 700, color: "#111827", margin: "4px 0" }}>
                           {item.title}
                         </h4>
-                        <p style={{ fontSize: "0.82rem", color: "#94a3b8", margin: "0 0 8px 0" }}>
+                        <p style={{ fontSize: "0.82rem", color: "#526072", margin: "0 0 8px 0" }}>
                           📍 {item.loc}
                         </p>
-                        <div style={{ fontSize: "0.8rem", color: "#cbd5e1", marginBottom: "12px" }}>
+                        <div style={{ fontSize: "0.8rem", color: "#3f4b5c", marginBottom: "12px" }}>
                           {item.bhk}
                         </div>
                         <Box
@@ -275,13 +275,13 @@ export default function ProductSection() {
                             justifyContent: "space-between",
                             alignItems: "center",
                             pt: 1.5,
-                            borderTop: "1px solid rgba(255, 255, 255, 0.06)",
+                            borderTop: "1px solid rgba(120, 83, 40, 0.06)",
                           }}
                         >
-                          <span style={{ fontSize: "1.1rem", fontWeight: 800, color: "#34d399" }}>
+                          <span style={{ fontSize: "1.1rem", fontWeight: 800, color: "#047857" }}>
                             {item.price}
                           </span>
-                          <span style={{ fontSize: "0.76rem", color: "#94a3b8" }}>
+                          <span style={{ fontSize: "0.76rem", color: "#526072" }}>
                             Ready to match
                           </span>
                         </Box>
@@ -295,10 +295,10 @@ export default function ProductSection() {
               {activeTab === "leads" && (
                 <Box className="pf-animate-fade-in">
                   <Box sx={{ mb: 3 }}>
-                    <h3 style={{ fontSize: "1.2rem", fontWeight: 700, color: "#ffffff", margin: "0 0 4px 0" }}>
+                    <h3 style={{ fontSize: "1.2rem", fontWeight: 700, color: "#111827", margin: "0 0 4px 0" }}>
                       Intelligent Buyer Pipeline
                     </h3>
-                    <p style={{ fontSize: "0.84rem", color: "#94a3b8", margin: 0 }}>
+                    <p style={{ fontSize: "0.84rem", color: "#526072", margin: 0 }}>
                       Automatic intent scoring and actionable site visit schedules
                     </p>
                   </Box>
@@ -334,7 +334,7 @@ export default function ProductSection() {
                         bhk: "3 BHK + Study",
                         priority: "FOLLOW-UP",
                         priorityBg: "rgba(245, 158, 11, 0.15)",
-                        priorityColor: "#f59e0b",
+                        priorityColor: "#b45309",
                         stage: "Awaiting Loan Pre-Approval",
                         matched: "Prateek Edifice #A-1904",
                       },
@@ -342,8 +342,8 @@ export default function ProductSection() {
                       <Box
                         key={lead.name}
                         sx={{
-                          background: "rgba(255, 255, 255, 0.02)",
-                          border: "1px solid rgba(255, 255, 255, 0.08)",
+                          background: "rgba(120, 83, 40, 0.02)",
+                          border: "1px solid rgba(120, 83, 40, 0.08)",
                           borderRadius: "10px",
                           p: 2.5,
                         }}
@@ -365,25 +365,25 @@ export default function ProductSection() {
                             WhatsApp Lead
                           </span>
                         </Box>
-                        <h4 style={{ fontSize: "1rem", fontWeight: 700, color: "#ffffff", margin: "0 0 2px 0" }}>
+                        <h4 style={{ fontSize: "1rem", fontWeight: 700, color: "#111827", margin: "0 0 2px 0" }}>
                           {lead.name}
                         </h4>
-                        <p style={{ fontSize: "0.78rem", color: "#94a3b8", margin: "0 0 10px 0" }}>
+                        <p style={{ fontSize: "0.78rem", color: "#526072", margin: "0 0 10px 0" }}>
                           {lead.phone}
                         </p>
                         <Box sx={{ display: "flex", gap: 1, mb: 1.5 }}>
-                          <span style={{ fontSize: "0.75rem", background: "rgba(255, 255, 255, 0.05)", padding: "2px 6px", borderRadius: "4px", color: "#cbd5e1" }}>
+                          <span style={{ fontSize: "0.75rem", background: "rgba(120, 83, 40, 0.05)", padding: "2px 6px", borderRadius: "4px", color: "#3f4b5c" }}>
                             💰 {lead.budget}
                           </span>
-                          <span style={{ fontSize: "0.75rem", background: "rgba(255, 255, 255, 0.05)", padding: "2px 6px", borderRadius: "4px", color: "#cbd5e1" }}>
+                          <span style={{ fontSize: "0.75rem", background: "rgba(120, 83, 40, 0.05)", padding: "2px 6px", borderRadius: "4px", color: "#3f4b5c" }}>
                             🛏️ {lead.bhk}
                           </span>
                         </Box>
-                        <p style={{ fontSize: "0.8rem", color: "#38bdf8", margin: "0 0 6px 0", fontWeight: 500 }}>
+                        <p style={{ fontSize: "0.8rem", color: "#0369a1", margin: "0 0 6px 0", fontWeight: 500 }}>
                           ✓ {lead.stage}
                         </p>
-                        <div style={{ fontSize: "0.75rem", color: "#94a3b8" }}>
-                          Matched: <span style={{ color: "#ffffff" }}>{lead.matched}</span>
+                        <div style={{ fontSize: "0.75rem", color: "#526072" }}>
+                          Matched: <span style={{ color: "#111827" }}>{lead.matched}</span>
                         </div>
                       </Box>
                     ))}
@@ -395,36 +395,36 @@ export default function ProductSection() {
               {activeTab === "chat" && (
                 <Box className="pf-animate-fade-in">
                   <Box sx={{ mb: 3 }}>
-                    <h3 style={{ fontSize: "1.2rem", fontWeight: 700, color: "#ffffff", margin: "0 0 4px 0" }}>
+                    <h3 style={{ fontSize: "1.2rem", fontWeight: 700, color: "#111827", margin: "0 0 4px 0" }}>
                       Live Conversation Intelligence
                     </h3>
-                    <p style={{ fontSize: "0.84rem", color: "#94a3b8", margin: 0 }}>
-                      Real-time transcripts with extracted criteria and dealer override controls
+                    <p style={{ fontSize: "0.84rem", color: "#526072", margin: 0 }}>
+                      Buyer conversations turned into clear, structured requirements
                     </p>
                   </Box>
 
                   <Box sx={{ display: "grid", gridTemplateColumns: { xs: "1fr", md: "1.2fr 0.8fr" }, gap: 3 }}>
                     <Box
                       sx={{
-                        background: "#080e18",
-                        border: "1px solid rgba(255, 255, 255, 0.08)",
+                        background: "#fffaf3",
+                        border: "1px solid rgba(120, 83, 40, 0.08)",
                         borderRadius: "10px",
                         p: 2.5,
                       }}
                     >
-                      <span style={{ fontSize: "0.75rem", color: "#10b981", fontWeight: 700, textTransform: "uppercase" }}>
-                        Live WhatsApp Session • Dual Mode Active
+                      <span style={{ fontSize: "0.75rem", color: "#047857", fontWeight: 700, textTransform: "uppercase" }}>
+                        Sample WhatsApp Conversation
                       </span>
                       <Box sx={{ display: "flex", flexDirection: "column", gap: 1.5, mt: 2 }}>
-                        <Box sx={{ p: 1.5, borderRadius: "8px", background: "rgba(255, 255, 255, 0.03)" }}>
-                          <span style={{ fontSize: "0.72rem", color: "#94a3b8" }}>Buyer:</span>
-                          <p style={{ fontSize: "0.85rem", color: "#e2e8f0", margin: "2px 0 0 0" }}>
+                        <Box sx={{ p: 1.5, borderRadius: "8px", background: "rgba(120, 83, 40, 0.03)" }}>
+                          <span style={{ fontSize: "0.72rem", color: "#526072" }}>Buyer:</span>
+                          <p style={{ fontSize: "0.85rem", color: "#334155", margin: "2px 0 0 0" }}>
                             Hi, I saw your board in Sector 75. Do you have any 2 BHK available immediately?
                           </p>
                         </Box>
                         <Box sx={{ p: 1.5, borderRadius: "8px", background: "rgba(16, 185, 129, 0.08)", border: "1px solid rgba(16, 185, 129, 0.2)" }}>
-                          <span style={{ fontSize: "0.72rem", color: "#34d399", fontWeight: 600 }}>BuyerBot (PropFlow):</span>
-                          <p style={{ fontSize: "0.85rem", color: "#ffffff", margin: "2px 0 0 0" }}>
+                          <span style={{ fontSize: "0.72rem", color: "#047857", fontWeight: 600 }}>BuyerBot (PropFlow):</span>
+                          <p style={{ fontSize: "0.85rem", color: "#111827", margin: "2px 0 0 0" }}>
                             Yes! We represent 2 verified ready-to-move 2 BHK apartments in Sector 75 with modular kitchens and car parking. What price bracket are you comfortable with?
                           </p>
                         </Box>
@@ -433,27 +433,27 @@ export default function ProductSection() {
 
                     <Box
                       sx={{
-                        background: "rgba(255, 255, 255, 0.02)",
-                        border: "1px solid rgba(255, 255, 255, 0.08)",
+                        background: "rgba(120, 83, 40, 0.02)",
+                        border: "1px solid rgba(120, 83, 40, 0.08)",
                         borderRadius: "10px",
                         p: 2.5,
                       }}
                     >
-                      <h4 style={{ fontSize: "0.95rem", fontWeight: 700, color: "#ffffff", margin: "0 0 10px 0" }}>
+                      <h4 style={{ fontSize: "0.95rem", fontWeight: 700, color: "#111827", margin: "0 0 10px 0" }}>
                         Extracted Entity Card
                       </h4>
                       <Box sx={{ display: "flex", flexDirection: "column", gap: 1 }}>
-                        <div style={{ fontSize: "0.8rem", color: "#94a3b8" }}>
-                          Target Locality: <strong style={{ color: "#ffffff" }}>Sector 75, Noida</strong>
+                        <div style={{ fontSize: "0.8rem", color: "#526072" }}>
+                          Target Locality: <strong style={{ color: "#111827" }}>Sector 75, Noida</strong>
                         </div>
-                        <div style={{ fontSize: "0.8rem", color: "#94a3b8" }}>
-                          Configuration: <strong style={{ color: "#ffffff" }}>2 BHK</strong>
+                        <div style={{ fontSize: "0.8rem", color: "#526072" }}>
+                          Configuration: <strong style={{ color: "#111827" }}>2 BHK</strong>
                         </div>
-                        <div style={{ fontSize: "0.8rem", color: "#94a3b8" }}>
-                          Possession Timeline: <strong style={{ color: "#ffffff" }}>Immediate (Ready)</strong>
+                        <div style={{ fontSize: "0.8rem", color: "#526072" }}>
+                          Possession Timeline: <strong style={{ color: "#111827" }}>Immediate (Ready)</strong>
                         </div>
-                        <div style={{ fontSize: "0.8rem", color: "#94a3b8" }}>
-                          Dealer Intervention: <strong style={{ color: "#10b981" }}>Not Required Yet (AI Active)</strong>
+                        <div style={{ fontSize: "0.8rem", color: "#526072" }}>
+                          Your Follow-up: <strong style={{ color: "#047857" }}>Not Needed Yet</strong>
                         </div>
                       </Box>
                     </Box>
@@ -465,10 +465,10 @@ export default function ProductSection() {
               {activeTab === "matcher" && (
                 <Box className="pf-animate-fade-in">
                   <Box sx={{ mb: 3 }}>
-                    <h3 style={{ fontSize: "1.2rem", fontWeight: 700, color: "#ffffff", margin: "0 0 4px 0" }}>
+                    <h3 style={{ fontSize: "1.2rem", fontWeight: 700, color: "#111827", margin: "0 0 4px 0" }}>
                       Deterministic Matching Engine
                     </h3>
-                    <p style={{ fontSize: "0.84rem", color: "#94a3b8", margin: 0 }}>
+                    <p style={{ fontSize: "0.84rem", color: "#526072", margin: 0 }}>
                       Guaranteed zero hallucination: only your database properties are queried and delivered
                     </p>
                   </Box>
@@ -482,24 +482,24 @@ export default function ProductSection() {
                     }}
                   >
                     <Box sx={{ display: "flex", alignItems: "center", gap: 1.5, mb: 2 }}>
-                      <ShieldOutlinedIcon sx={{ fontSize: 24, color: "#10b981" }} />
-                      <h4 style={{ fontSize: "1.05rem", fontWeight: 700, color: "#ffffff", margin: 0 }}>
+                      <ShieldOutlinedIcon sx={{ fontSize: 24, color: "#047857" }} />
+                      <h4 style={{ fontSize: "1.05rem", fontWeight: 700, color: "#111827", margin: 0 }}>
                         Authoritative Inventory Boundary
                       </h4>
                     </Box>
-                    <p style={{ fontSize: "0.88rem", color: "#cbd5e1", lineHeight: 1.6, margin: "0 0 16px 0" }}>
+                    <p style={{ fontSize: "0.88rem", color: "#3f4b5c", lineHeight: 1.6, margin: "0 0 16px 0" }}>
                       Unlike general chatbots that make up nonexistent properties, PropFlow passes conversational requirements through your private `matchingService`. If a requirement cannot be fulfilled by your inventory, BuyerBot logs the request and notifies you without making false claims.
                     </p>
                     <Box sx={{ display: "flex", flexWrap: "wrap", gap: 2 }}>
-                      <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: "0.82rem", color: "#34d399" }}>
+                      <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: "0.82rem", color: "#047857" }}>
                         <CheckCircleIcon sx={{ fontSize: 16 }} />
                         <span>Strict Price Range Boundary</span>
                       </div>
-                      <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: "0.82rem", color: "#34d399" }}>
+                      <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: "0.82rem", color: "#047857" }}>
                         <CheckCircleIcon sx={{ fontSize: 16 }} />
                         <span>Exact BHK & Locality Filtering</span>
                       </div>
-                      <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: "0.82rem", color: "#34d399" }}>
+                      <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: "0.82rem", color: "#047857" }}>
                         <CheckCircleIcon sx={{ fontSize: 16 }} />
                         <span>Exclusive Dealer Inventory Scope</span>
                       </div>

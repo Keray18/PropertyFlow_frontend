@@ -23,23 +23,23 @@ export default function FAQSection() {
     },
     {
       q: "Can PropFlow recommend properties from my inventory?",
-      a: "Yes. That is the core capability. You upload your active property listings (including location, price, configuration, carpet area, and brochure attachments) to your dashboard. When a buyer mentions their requirements, PropFlow's matching engine queries your listings and recommends exact matches.",
+      a: "Yes. That is the core capability. You upload your active property listings (including location, price, configuration, carpet area, and photos and videos) to your dashboard. When a buyer mentions their requirements, PropFlow's matching engine queries your listings and recommends exact matches.",
     },
     {
       q: "Can PropFlow invent or recommend properties outside my inventory?",
       a: "No. PropFlow adheres to strict deterministic guardrails. The AI model handles conversation and natural language extraction only. The backend matchingService is authoritative and strictly constrained to your verified database listings. If you do not have a match, PropFlow informs the buyer and records their requirement for you to review.",
     },
     {
-      q: "Can I manage my leads and take over conversations?",
-      a: "Yes. PropFlow features a dual-mode system. You can view all incoming enquiries, review extracted requirement cards, and monitor live chat transcripts. You can step into any WhatsApp conversation directly from your phone or dashboard whenever a lead is ready for site visits or negotiation.",
+      q: "Can I manage my leads and follow up myself?",
+      a: "Yes. Your dashboard lists leads with their requirements and status. When a buyer asks for a site visit or a call, the bot stops replying so you can contact them yourself.",
     },
     {
       q: "Does PropFlow replace the real estate dealer?",
-      a: "Not at all. Real estate deals are closed on personal relationships, trust, site visits, and negotiation. PropFlow acts as your 24/7 digital sales assistant that eliminates repetitive initial qualification and ensures you never lose a buyer due to delayed replies.",
+      a: "Not at all. Real estate deals are closed on personal relationships, trust, site visits, and negotiation. PropFlow acts as your 24/7 digital sales assistant that eliminates repetitive initial qualification and helps you lose fewer buyers to delayed replies.",
     },
     {
       q: "How do I get started?",
-      a: "Getting started takes just a few minutes. Sign in with your phone number via secure OTP, add your initial property inventory to your catalog, and connect your WhatsApp Business account through Meta's supported onboarding flow.",
+      a: "Sign in with your phone number via secure OTP, add your initial property inventory to your catalog, and connect your WhatsApp Business account through Meta's supported onboarding flow.",
     },
   ];
 
@@ -107,7 +107,7 @@ export default function FAQSection() {
                       style={{
                         fontSize: "1.05rem",
                         fontWeight: 600,
-                        color: isOpen ? "#ffffff" : "#e2e8f0",
+                        color: isOpen ? "#111827" : "#334155",
                         transition: "color 0.18s ease",
                       }}
                     >
@@ -117,7 +117,7 @@ export default function FAQSection() {
                       sx={{
                         transform: isOpen ? "rotate(180deg)" : "rotate(0deg)",
                         transition: "transform 0.25s cubic-bezier(0.16, 1, 0.3, 1)",
-                        color: isOpen ? "#34d399" : "#94a3b8",
+                        color: isOpen ? "#047857" : "#526072",
                         display: "flex",
                         alignItems: "center",
                         flexShrink: 0,
@@ -133,10 +133,10 @@ export default function FAQSection() {
                         px: 3,
                         pb: 3,
                         pt: 0,
-                        color: "#94a3b8",
+                        color: "#526072",
                         fontSize: "0.92rem",
                         lineHeight: 1.65,
-                        borderTop: "1px solid rgba(255, 255, 255, 0.04)",
+                        borderTop: "1px solid rgba(120, 83, 40, 0.04)",
                       }}
                       className="pf-animate-fade-in"
                     >

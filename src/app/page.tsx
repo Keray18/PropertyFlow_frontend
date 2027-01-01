@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import LandingClient from "./LandingClient";
 
 export const metadata: Metadata = {
-  title: "PropFlow — Your AI-Powered WhatsApp Sales Assistant",
+  title: "PropFlow — Stop Losing Property Buyers on WhatsApp",
   description:
-    "PropFlow helps real-estate dealers manage WhatsApp enquiries, understand buyer requirements, match properties, and organize leads in one intelligent workspace.",
+    "Missing property enquiries while you're busy? PropFlow replies on WhatsApp, matches your listings and saves the lead. For dealers in Noida, Gurugram, Delhi and Chandigarh.",
   keywords: [
     "real estate sales assistant",
     "whatsapp real estate bot",
@@ -14,17 +14,17 @@ export const metadata: Metadata = {
     "real estate inventory matching",
   ],
   openGraph: {
-    title: "PropFlow — Your AI-Powered WhatsApp Sales Assistant",
+    title: "PropFlow — Stop Losing Property Buyers on WhatsApp",
     description:
-      "PropFlow transforms your WhatsApp into an AI-powered property sales assistant—engaging buyers, understanding their requirements, matching your inventory, and helping you identify serious opportunities.",
+      "A late reply can send your buyer to the next dealer. PropFlow answers, matches your listings and saves the lead.",
     type: "website",
     siteName: "PropFlow",
   },
   twitter: {
     card: "summary_large_image",
-    title: "PropFlow — Your AI-Powered WhatsApp Sales Assistant",
+    title: "PropFlow — Stop Losing Property Buyers on WhatsApp",
     description:
-      "Your WhatsApp. Your Properties. Your AI Sales Team. Built for real-estate professionals who want to work smarter and move faster.",
+      "Buyers are messaging while you're on a site visit. Stop losing them.",
   },
 };
 

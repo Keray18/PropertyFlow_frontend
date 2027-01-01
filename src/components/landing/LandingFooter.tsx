@@ -12,8 +12,8 @@ export default function LandingFooter() {
     <Box
       component="footer"
       sx={{
-        borderTop: "1px solid rgba(255, 255, 255, 0.08)",
-        background: "#04070b",
+        borderTop: "1px solid rgba(120, 83, 40, 0.08)",
+        background: "#fdf3e7",
         pt: 8,
         pb: 6,
         px: { xs: 2.5, md: 4 },
@@ -59,17 +59,17 @@ export default function LandingFooter() {
                   fontSize: "1.25rem",
                   fontWeight: 800,
                   letterSpacing: "-0.03em",
-                  color: "#f8fafc",
+                  color: "#1f2937",
                 }}
               >
-                Prop<span style={{ color: "#34d399" }}>Flow</span>
+                Prop<span style={{ color: "#047857" }}>Flow</span>
               </span>
             </Box>
 
             <p
               style={{
                 fontSize: "0.88rem",
-                color: "#94a3b8",
+                color: "#526072",
                 lineHeight: 1.6,
                 maxWidth: 360,
                 margin: "0 0 16px 0",
@@ -98,7 +98,7 @@ export default function LandingFooter() {
                 fontWeight: 700,
                 letterSpacing: "0.08em",
                 textTransform: "uppercase",
-                color: "#ffffff",
+                color: "#111827",
                 marginBottom: "16px",
               }}
             >
@@ -116,13 +116,13 @@ export default function LandingFooter() {
                   key={link.label}
                   href={link.href}
                   style={{
-                    color: "#94a3b8",
+                    color: "#526072",
                     fontSize: "0.88rem",
                     textDecoration: "none",
                     transition: "color 0.18s ease",
                   }}
-                  onMouseEnter={(e) => (e.currentTarget.style.color = "#ffffff")}
-                  onMouseLeave={(e) => (e.currentTarget.style.color = "#94a3b8")}
+                  onMouseEnter={(e) => (e.currentTarget.style.color = "#111827")}
+                  onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
                 >
                   {link.label}
                 </a>
@@ -138,7 +138,7 @@ export default function LandingFooter() {
                 fontWeight: 700,
                 letterSpacing: "0.08em",
                 textTransform: "uppercase",
-                color: "#ffffff",
+                color: "#111827",
                 marginBottom: "16px",
               }}
             >
@@ -148,39 +148,39 @@ export default function LandingFooter() {
               <Link
                 href="/login"
                 style={{
-                  color: "#94a3b8",
+                  color: "#526072",
                   fontSize: "0.88rem",
                   textDecoration: "none",
                   transition: "color 0.18s ease",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#ffffff")}
-                onMouseLeave={(e) => (e.currentTarget.style.color = "#94a3b8")}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "#111827")}
+                onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
               >
                 Dealer Log In
               </Link>
               <Link
                 href="/login"
                 style={{
-                  color: "#94a3b8",
+                  color: "#526072",
                   fontSize: "0.88rem",
                   textDecoration: "none",
                   transition: "color 0.18s ease",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#ffffff")}
-                onMouseLeave={(e) => (e.currentTarget.style.color = "#94a3b8")}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "#111827")}
+                onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
               >
                 Register Account
               </Link>
               <Link
                 href="/privacy"
                 style={{
-                  color: "#94a3b8",
+                  color: "#526072",
                   fontSize: "0.88rem",
                   textDecoration: "none",
                   transition: "color 0.18s ease",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#ffffff")}
-                onMouseLeave={(e) => (e.currentTarget.style.color = "#94a3b8")}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "#111827")}
+                onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
               >
                 Privacy Policy
               </Link>
@@ -192,7 +192,7 @@ export default function LandingFooter() {
         <Box
           sx={{
             pt: 4,
-            borderTop: "1px solid rgba(255, 255, 255, 0.05)",
+            borderTop: "1px solid rgba(120, 83, 40, 0.05)",
             display: "flex",
             flexDirection: { xs: "column", sm: "row" },
             alignItems: "center",

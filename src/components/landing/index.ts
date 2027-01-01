@@ -1,5 +1,6 @@
 export { default as LandingNavbar } from "./LandingNavbar";
 export { default as HeroSection } from "./HeroSection";
+export { default as LeakCalculatorSection } from "./LeakCalculatorSection";
 export { default as ProblemSection } from "./ProblemSection";
 export { default as HowItWorksSection } from "./HowItWorksSection";
 export { default as ProductSection } from "./ProductSection";

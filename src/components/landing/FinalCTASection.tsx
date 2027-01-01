@@ -25,11 +25,11 @@ export default function FinalCTASection() {
               position: "relative",
               borderRadius: "24px",
               background:
-                "linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(14, 22, 36, 0.95) 50%, rgba(6, 10, 16, 0.98) 100%)",
+                "linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(255, 253, 249, 0.95) 50%, rgba(255, 253, 249, 0.98) 100%)",
               border: "1px solid rgba(16, 185, 129, 0.35)",
               p: { xs: 4, sm: 6, md: 8 },
               textAlign: "center",
-              boxShadow: "0 25px 60px -15px rgba(0, 0, 0, 0.8)",
+              boxShadow: "0 25px 60px -15px rgba(120, 83, 40, 0.144)",
               overflow: "hidden",
             }}
           >
@@ -50,7 +50,7 @@ export default function FinalCTASection() {
 
             <div className="pf-eyebrow">
               <span className="pf-eyebrow-dot" />
-              <span>START YOUR AI SALES OPERATION</span>
+              <span>YOUR NEXT BUYER IS ABOUT TO MESSAGE</span>
             </div>
 
             <h2
@@ -60,7 +60,7 @@ export default function FinalCTASection() {
                 margin: "0 auto 20px auto",
               }}
             >
-              The future of your real-estate business starts with one connection.
+              Don&apos;t let the next enquiry go cold.
             </h2>
 
             <p
@@ -71,8 +71,8 @@ export default function FinalCTASection() {
                 maxWidth: "580px",
               }}
             >
-              Bring your properties, enquiries, and buyer conversations into one
-              intelligent workflow.
+              We&apos;re here to help you answer more buyers and follow up on
+              more of them, so your numbers can grow.
             </p>
 
             {/* CTAs */}
@@ -91,7 +91,7 @@ export default function FinalCTASection() {
                 className="pf-btn-primary"
                 style={{ padding: "14px 34px", fontSize: "1rem" }}
               >
-                <span>Get Started</span>
+                <span>Stop Losing Leads</span>
                 <ArrowForwardIcon sx={{ fontSize: 18 }} />
               </Link>
 
@@ -113,24 +113,24 @@ export default function FinalCTASection() {
                 gap: { xs: 2, sm: 3 },
                 flexWrap: "wrap",
                 pt: 2,
-                borderTop: "1px solid rgba(255, 255, 255, 0.08)",
+                borderTop: "1px solid rgba(120, 83, 40, 0.08)",
               }}
             >
               <Box sx={{ display: "flex", alignItems: "center", gap: 0.8 }}>
-                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#10b981" }} />
-                <span style={{ fontSize: "0.82rem", color: "#cbd5e1" }}>
-                  Instant WhatsApp Setup
+                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#047857" }} />
+                <span style={{ fontSize: "0.82rem", color: "#3f4b5c" }}>
+                  Hindi, English &amp; Hinglish
                 </span>
               </Box>
               <Box sx={{ display: "flex", alignItems: "center", gap: 0.8 }}>
-                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#10b981" }} />
-                <span style={{ fontSize: "0.82rem", color: "#cbd5e1" }}>
+                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#047857" }} />
+                <span style={{ fontSize: "0.82rem", color: "#3f4b5c" }}>
                   Official Meta Cloud API
                 </span>
               </Box>
               <Box sx={{ display: "flex", alignItems: "center", gap: 0.8 }}>
-                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#10b981" }} />
-                <span style={{ fontSize: "0.82rem", color: "#cbd5e1" }}>
+                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#047857" }} />
+                <span style={{ fontSize: "0.82rem", color: "#3f4b5c" }}>
                   100% Private Dealer Inventory
                 </span>
               </Box>

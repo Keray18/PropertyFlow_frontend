@@ -13,24 +13,24 @@ import { Reveal } from "./animations";
 export default function DealerSection() {
   const pillars = [
     {
-      icon: <BusinessOutlinedIcon sx={{ fontSize: 24, color: "#10b981" }} />,
+      icon: <BusinessOutlinedIcon sx={{ fontSize: 24, color: "#047857" }} />,
       title: "Isolated Dealer Workspace",
       desc: "Your property listings are strictly private to your account. Unlike public portals, your inventory is never surfaced to competing brokers or pooled into a shared marketplace.",
     },
     {
-      icon: <WhatsAppIcon sx={{ fontSize: 24, color: "#25d366" }} />,
+      icon: <WhatsAppIcon sx={{ fontSize: 24, color: "#128c7e" }} />,
       title: "Your Verified WhatsApp Identity",
-      desc: "All conversations take place through your connected WhatsApp Business profile. Buyers see your business name, logo, phone number, and official green checkmark.",
+      desc: "All conversations take place through your connected WhatsApp Business profile. Buyers see your business name, logo, and phone number.",
     },
     {
-      icon: <GroupsOutlinedIcon sx={{ fontSize: 24, color: "#38bdf8" }} />,
+      icon: <GroupsOutlinedIcon sx={{ fontSize: 24, color: "#0369a1" }} />,
       title: "Exclusive Lead Ownership",
       desc: "Every lead generated through your WhatsApp number belongs exclusively to you. PropFlow never distributes, resells, or auctions buyer enquiries to other parties.",
     },
     {
       icon: <LockOutlinedIcon sx={{ fontSize: 24, color: "#a855f7" }} />,
       title: "Private Conversation Data",
-      desc: "Transcripts, client budgets, and negotiated terms remain within your authenticated workspace, giving you a private CRM asset that grows with your business.",
+      desc: "Buyer requirements, budgets and lead status remain within your authenticated workspace, giving you a private CRM asset that grows with your business.",
     },
   ];
 
@@ -83,8 +83,8 @@ export default function DealerSection() {
                     width: 48,
                     height: 48,
                     borderRadius: "12px",
-                    background: "rgba(255, 255, 255, 0.04)",
-                    border: "1px solid rgba(255, 255, 255, 0.08)",
+                    background: "rgba(120, 83, 40, 0.04)",
+                    border: "1px solid rgba(120, 83, 40, 0.08)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -98,7 +98,7 @@ export default function DealerSection() {
                   style={{
                     fontSize: "1.2rem",
                     fontWeight: 700,
-                    color: "#f8fafc",
+                    color: "#1f2937",
                     marginBottom: "10px",
                     letterSpacing: "-0.015em",
                   }}
@@ -109,7 +109,7 @@ export default function DealerSection() {
                 <p
                   style={{
                     fontSize: "0.92rem",
-                    color: "#94a3b8",
+                    color: "#526072",
                     lineHeight: 1.65,
                     margin: 0,
                   }}
@@ -138,12 +138,12 @@ export default function DealerSection() {
           >
             <Box sx={{ maxWidth: 650 }}>
               <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 1 }}>
-                <ShieldOutlinedIcon sx={{ fontSize: 20, color: "#10b981" }} />
+                <ShieldOutlinedIcon sx={{ fontSize: 20, color: "#047857" }} />
                 <span
                   style={{
                     fontSize: "0.85rem",
                     fontWeight: 700,
-                    color: "#10b981",
+                    color: "#047857",
                     textTransform: "uppercase",
                   }}
                 >
@@ -154,7 +154,7 @@ export default function DealerSection() {
                 style={{
                   fontSize: "1.18rem",
                   fontWeight: 700,
-                  color: "#ffffff",
+                  color: "#111827",
                   marginBottom: "8px",
                 }}
               >
@@ -163,7 +163,7 @@ export default function DealerSection() {
               <p
                 style={{
                   fontSize: "0.9rem",
-                  color: "#94a3b8",
+                  color: "#526072",
                   lineHeight: 1.6,
                   margin: 0,
                 }}
@@ -184,8 +184,8 @@ export default function DealerSection() {
             >
               {[
                 "100% Dedicated Dealer Tenancy",
-                "Official Meta Cloud API Partner Tech",
-                "Non-Exclusive Inventory Exclusivity",
+                "Built on Meta's WhatsApp Cloud API",
+                "Your Inventory Stays Private",
               ].map((badge) => (
                 <Box
                   key={badge}
@@ -196,15 +196,15 @@ export default function DealerSection() {
                     px: 2,
                     py: 1,
                     borderRadius: "6px",
-                    background: "rgba(255, 255, 255, 0.03)",
-                    border: "1px solid rgba(255, 255, 255, 0.06)",
+                    background: "rgba(120, 83, 40, 0.03)",
+                    border: "1px solid rgba(120, 83, 40, 0.06)",
                   }}
                 >
-                  <CheckCircleIcon sx={{ fontSize: 16, color: "#34d399" }} />
+                  <CheckCircleIcon sx={{ fontSize: 16, color: "#047857" }} />
                   <span
                     style={{
                       fontSize: "0.82rem",
-                      color: "#e2e8f0",
+                      color: "#334155",
                       fontWeight: 500,
                     }}
                   >

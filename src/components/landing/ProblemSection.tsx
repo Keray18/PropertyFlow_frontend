@@ -18,7 +18,7 @@ export default function ProblemSection() {
       time: "11:15 PM Inbound",
       title: "Delayed Replies Cost Serious Deals",
       pain: "High-intent buyers enquire late in the evening or during your site visits. An unanswered message means they reach out to the next broker in minutes.",
-      solution: "Instant 24/7 engagement under 3 seconds ensures no buyer leaves without having their requirements acknowledged and logged.",
+      solution: "Buyers get a reply even when you can't pick up the phone, and their requirements are saved.",
     },
     {
       icon: <FindInPageIcon sx={{ color: "#ef4444", fontSize: 24 }} />,
@@ -51,10 +51,10 @@ export default function ProblemSection() {
           <Box sx={{ maxWidth: 840, mx: "auto", textAlign: "center", mb: 7 }}>
             <div className="pf-eyebrow">
               <span className="pf-eyebrow-dot" />
-              <span>THE OPERATIONAL BOTTLENECK</span>
+              <span>WHERE YOUR LEADS SLIP AWAY</span>
             </div>
             <h2 className="pf-heading-lg">
-              Your next buyer won&apos;t always wait for your reply.
+              Every missed reply is a buyer you may have lost.
             </h2>
             <p
               className="pf-body-lead"
@@ -114,9 +114,9 @@ export default function ProblemSection() {
                       fontSize: "0.72rem",
                       fontWeight: 700,
                       letterSpacing: "0.06em",
-                      color: "#94a3b8",
+                      color: "#526072",
                       textTransform: "uppercase",
-                      background: "rgba(255, 255, 255, 0.04)",
+                      background: "rgba(120, 83, 40, 0.04)",
                       padding: "4px 10px",
                       borderRadius: "4px",
                     }}
@@ -130,7 +130,7 @@ export default function ProblemSection() {
                   style={{
                     fontSize: "1.2rem",
                     fontWeight: 700,
-                    color: "#f8fafc",
+                    color: "#1f2937",
                     marginBottom: "10px",
                     letterSpacing: "-0.015em",
                   }}
@@ -141,7 +141,7 @@ export default function ProblemSection() {
                 <p
                   style={{
                     fontSize: "0.9rem",
-                    color: "#94a3b8",
+                    color: "#526072",
                     lineHeight: 1.6,
                     marginBottom: "18px",
                   }}
@@ -154,21 +154,21 @@ export default function ProblemSection() {
                   sx={{
                     mt: "auto",
                     pt: 2,
-                    borderTop: "1px solid rgba(255, 255, 255, 0.06)",
+                    borderTop: "1px solid rgba(120, 83, 40, 0.06)",
                     display: "flex",
                     alignItems: "flex-start",
                     gap: 1.2,
                   }}
                 >
                   <CheckCircleOutlinedIcon
-                    sx={{ fontSize: 18, color: "#10b981", mt: 0.3, flexShrink: 0 }}
+                    sx={{ fontSize: 18, color: "#047857", mt: 0.3, flexShrink: 0 }}
                   />
                   <div>
                     <span
                       style={{
                         fontSize: "0.76rem",
                         fontWeight: 700,
-                        color: "#34d399",
+                        color: "#047857",
                         textTransform: "uppercase",
                         letterSpacing: "0.04em",
                         display: "block",
@@ -180,7 +180,7 @@ export default function ProblemSection() {
                     <p
                       style={{
                         fontSize: "0.85rem",
-                        color: "#cbd5e1",
+                        color: "#3f4b5c",
                         lineHeight: 1.5,
                         margin: 0,
                       }}
@@ -202,7 +202,7 @@ export default function ProblemSection() {
               p: { xs: 3, md: 4 },
               borderRadius: "14px",
               background:
-                "linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(14, 22, 36, 0.8) 100%)",
+                "linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(255, 253, 249, 0.8) 100%)",
               border: "1px solid rgba(16, 185, 129, 0.2)",
               display: "flex",
               flexDirection: { xs: "column", md: "row" },
@@ -216,7 +216,7 @@ export default function ProblemSection() {
                 style={{
                   fontSize: "1.1rem",
                   fontWeight: 700,
-                  color: "#ffffff",
+                  color: "#111827",
                   marginBottom: "6px",
                 }}
               >
@@ -226,13 +226,12 @@ export default function ProblemSection() {
               <p
                 style={{
                   fontSize: "0.88rem",
-                  color: "#94a3b8",
+                  color: "#526072",
                   lineHeight: 1.55,
                   margin: 0,
                 }}
               >
-                PropFlow handles the early conversational heavy lifting, filters
-                out tire-kickers, and delivers verified buyer intent right into
+                PropFlow handles the early conversational heavy lifting, collects requirements, and puts buyer details right into
                 your hands when it is time to close.
               </p>
             </Box>
@@ -246,13 +245,13 @@ export default function ProblemSection() {
                   px: 2,
                   py: 1,
                   borderRadius: "8px",
-                  background: "rgba(255, 255, 255, 0.04)",
-                  border: "1px solid rgba(255, 255, 255, 0.08)",
+                  background: "rgba(120, 83, 40, 0.04)",
+                  border: "1px solid rgba(120, 83, 40, 0.08)",
                 }}
               >
-                <SpeedIcon sx={{ fontSize: 18, color: "#10b981" }} />
-                <span style={{ fontSize: "0.82rem", fontWeight: 600, color: "#ffffff" }}>
-                  &lt; 3s Response Time
+                <SpeedIcon sx={{ fontSize: 18, color: "#047857" }} />
+                <span style={{ fontSize: "0.82rem", fontWeight: 600, color: "#111827" }}>
+                  Replies While You&apos;re Busy
                 </span>
               </Box>
               <Box
@@ -263,13 +262,13 @@ export default function ProblemSection() {
                   px: 2,
                   py: 1,
                   borderRadius: "8px",
-                  background: "rgba(255, 255, 255, 0.04)",
-                  border: "1px solid rgba(255, 255, 255, 0.08)",
+                  background: "rgba(120, 83, 40, 0.04)",
+                  border: "1px solid rgba(120, 83, 40, 0.08)",
                 }}
               >
-                <ShieldOutlinedIcon sx={{ fontSize: 18, color: "#10b981" }} />
-                <span style={{ fontSize: "0.82rem", fontWeight: 600, color: "#ffffff" }}>
-                  Zero Inventory Leakage
+                <ShieldOutlinedIcon sx={{ fontSize: 18, color: "#047857" }} />
+                <span style={{ fontSize: "0.82rem", fontWeight: 600, color: "#111827" }}>
+                  Private Inventory
                 </span>
               </Box>
             </Box>

@@ -24,12 +24,12 @@ export default function HowItWorksSection() {
         "Official Meta Cloud API connectivity",
         "Safe, authorized dealer-level onboarding",
       ],
-      icon: <HubOutlinedIcon sx={{ fontSize: 26, color: "#10b981" }} />,
+      icon: <HubOutlinedIcon sx={{ fontSize: 26, color: "#047857" }} />,
       codeSnippet: `// Dealer WhatsApp Meta Connection
 Status: Connected
 Phone ID: +91 98XXX XXXXX
 Meta Webhook: Verified (200 OK)
-Mode: Dual-Mode (AI + Direct)`,
+Mode: AI first reply`,
     },
     {
       number: "02",
@@ -39,10 +39,10 @@ Mode: Dual-Mode (AI + Direct)`,
       desc: "Maintain the listings you represent. Input price points, locations, BHK configurations, carpet areas, amenities, and property images. Your listings remain strictly in your private workspace.",
       highlights: [
         "Private dealer catalog—never shared publicly",
-        "High-res floor plans & image attachments",
+        "Property photos & videos",
         "Structured budget, BHK, & locality tags",
       ],
-      icon: <AddHomeWorkOutlinedIcon sx={{ fontSize: 26, color: "#10b981" }} />,
+      icon: <AddHomeWorkOutlinedIcon sx={{ fontSize: 26, color: "#047857" }} />,
       codeSnippet: `// Inventory Catalog Schema
 Listing: Sector 75 Luxury 2 BHK
 Carpet: 1,080 sq.ft
@@ -58,10 +58,10 @@ Possession: Immediate`,
       desc: "When a potential buyer messages, PropFlow's BuyerBot greets them immediately. It conversationally extracts budget, locality, and size preferences, then matches against your inventory.",
       highlights: [
         "Understands natural Indian real estate nuances",
-        "Instant reply under 3 seconds",
+        "Replies even when you're busy",
         "Deterministic property matching engine",
       ],
-      icon: <ForumOutlinedIcon sx={{ fontSize: 26, color: "#10b981" }} />,
+      icon: <ForumOutlinedIcon sx={{ fontSize: 26, color: "#047857" }} />,
       codeSnippet: `// BuyerBot Inference & Match
 Extracted: { BHK: 2, Locality: "Sector 75", MaxBudget: 6000000 }
 Authoritative Match: 2 units identified
@@ -72,13 +72,13 @@ Delivered: Rich WhatsApp property brochure`,
       badge: "CRM Pipeline",
       title: "Focus on Serious Opportunities",
       subtitle: "Structured leads with full context ready for site visits",
-      desc: "Receive pre-qualified leads with structured requirements and conversation transcripts. Step in when buyers request site visits or pricing negotiations, ready to close.",
+      desc: "Receive pre-qualified leads with structured requirements. When a buyer asks for a site visit or a call, the bot stops and you take it from there.",
       highlights: [
         "Pre-qualified buyer intent scoring",
-        "Instant dealer alerts for site visits",
+        "Site-visit requests flagged for follow-up",
         "Clean pipeline management in dashboard",
       ],
-      icon: <AssignmentTurnedInOutlinedIcon sx={{ fontSize: 26, color: "#10b981" }} />,
+      icon: <AssignmentTurnedInOutlinedIcon sx={{ fontSize: 26, color: "#047857" }} />,
       codeSnippet: `// CRM Lead Card Generated
 Buyer: +91 98765 43210 (Mr. Verma)
 Lead Priority: HIGH (Hot Lead)
@@ -155,7 +155,7 @@ Action: Dealer follow-up assigned`,
                       style={{
                         fontSize: "1.7rem",
                         fontWeight: 800,
-                        color: isSelected ? "#34d399" : "#475569",
+                        color: isSelected ? "#047857" : "#475569",
                         letterSpacing: "-0.04em",
                         transition: "color 0.2s ease",
                       }}
@@ -169,10 +169,10 @@ Action: Dealer follow-up assigned`,
                         borderRadius: "10px",
                         background: isSelected
                           ? "rgba(16, 185, 129, 0.18)"
-                          : "rgba(255, 255, 255, 0.04)",
+                          : "rgba(120, 83, 40, 0.04)",
                         border: isSelected
                           ? "1px solid rgba(16, 185, 129, 0.4)"
-                          : "1px solid rgba(255, 255, 255, 0.08)",
+                          : "1px solid rgba(120, 83, 40, 0.08)",
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
@@ -187,7 +187,7 @@ Action: Dealer follow-up assigned`,
                     style={{
                       fontSize: "1.1rem",
                       fontWeight: 700,
-                      color: isSelected ? "#ffffff" : "#e2e8f0",
+                      color: isSelected ? "#111827" : "#334155",
                       marginBottom: "6px",
                       lineHeight: 1.3,
                     }}
@@ -198,7 +198,7 @@ Action: Dealer follow-up assigned`,
                   <p
                     style={{
                       fontSize: "0.82rem",
-                      color: "#94a3b8",
+                      color: "#526072",
                       lineHeight: 1.5,
                       margin: 0,
                     }}
@@ -216,7 +216,7 @@ Action: Dealer follow-up assigned`,
                         right: 20,
                         height: 3,
                         borderRadius: "2px",
-                        background: "linear-gradient(90deg, #10b981, #34d399)",
+                        background: "linear-gradient(90deg, #10b981, #047857)",
                       }}
                     />
                   )}
@@ -238,7 +238,7 @@ Action: Dealer follow-up assigned`,
               gridTemplateColumns: { xs: "1fr", md: "1.2fr 0.8fr" },
               gap: 4,
               alignItems: "center",
-              boxShadow: "0 20px 40px rgba(0, 0, 0, 0.5)",
+              boxShadow: "0 20px 40px rgba(120, 83, 40, 0.09)",
             }}
           >
             {/* Left Description & Highlights */}
@@ -248,7 +248,7 @@ Action: Dealer follow-up assigned`,
                   style={{
                     fontSize: "0.78rem",
                     fontWeight: 700,
-                    color: "#10b981",
+                    color: "#047857",
                     background: "rgba(16, 185, 129, 0.12)",
                     padding: "3px 10px",
                     borderRadius: "4px",
@@ -263,7 +263,7 @@ Action: Dealer follow-up assigned`,
                 style={{
                   fontSize: "1.5rem",
                   fontWeight: 700,
-                  color: "#ffffff",
+                  color: "#111827",
                   marginBottom: "14px",
                 }}
               >
@@ -273,7 +273,7 @@ Action: Dealer follow-up assigned`,
               <p
                 style={{
                   fontSize: "0.95rem",
-                  color: "#94a3b8",
+                  color: "#526072",
                   lineHeight: 1.65,
                   marginBottom: "20px",
                 }}
@@ -287,11 +287,11 @@ Action: Dealer follow-up assigned`,
                     key={highlight}
                     sx={{ display: "flex", alignItems: "center", gap: 1.2 }}
                   >
-                    <CheckCircleIcon sx={{ fontSize: 18, color: "#10b981" }} />
+                    <CheckCircleIcon sx={{ fontSize: 18, color: "#047857" }} />
                     <span
                       style={{
                         fontSize: "0.88rem",
-                        color: "#e2e8f0",
+                        color: "#334155",
                         fontWeight: 500,
                       }}
                     >
@@ -305,13 +305,13 @@ Action: Dealer follow-up assigned`,
             {/* Right System Log / Code Inspector Preview */}
             <Box
               sx={{
-                background: "#080e18",
-                border: "1px solid rgba(255, 255, 255, 0.08)",
+                background: "#fffaf3",
+                border: "1px solid rgba(120, 83, 40, 0.08)",
                 borderRadius: "12px",
                 p: 2.5,
                 fontFamily: "monospace",
                 fontSize: "0.82rem",
-                color: "#38bdf8",
+                color: "#0369a1",
                 lineHeight: 1.7,
                 overflowX: "auto",
               }}
@@ -323,15 +323,15 @@ Action: Dealer follow-up assigned`,
                   justifyContent: "space-between",
                   mb: 1.5,
                   pb: 1,
-                  borderBottom: "1px solid rgba(255, 255, 255, 0.06)",
+                  borderBottom: "1px solid rgba(120, 83, 40, 0.06)",
                 }}
               >
-                <span style={{ color: "#94a3b8", fontSize: "0.75rem" }}>
+                <span style={{ color: "#526072", fontSize: "0.75rem" }}>
                   SYSTEM LOG • STEP {steps[activeStep].number}
                 </span>
                 <span
                   style={{
-                    color: "#25d366",
+                    color: "#128c7e",
                     fontSize: "0.72rem",
                     fontWeight: 700,
                   }}
@@ -342,7 +342,7 @@ Action: Dealer follow-up assigned`,
               <pre
                 style={{
                   margin: 0,
-                  color: "#e2e8f0",
+                  color: "#334155",
                   whiteSpace: "pre-wrap",
                   fontFamily: "inherit",
                 }}
