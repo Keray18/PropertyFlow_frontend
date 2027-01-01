@@ -45,7 +45,7 @@ export default function Sidebar({ mobileOpen, onMobileClose }: SidebarProps) {
         <WhatsAppIcon sx={{ color: "primary.main", fontSize: 32 }} />
         <Box>
           <Typography variant="subtitle1" sx={{ fontWeight: 700, lineHeight: 1.2 }}>
-            PropFlow
+            Bravik AI
           </Typography>
           <Typography variant="caption" color="text.secondary">
             Dealer Portal

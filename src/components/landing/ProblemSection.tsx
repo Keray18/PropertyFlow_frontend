@@ -116,7 +116,7 @@ export default function ProblemSection() {
                       letterSpacing: "0.06em",
                       color: "#526072",
                       textTransform: "uppercase",
-                      background: "rgba(120, 83, 40, 0.04)",
+                      background: "rgba(23, 23, 84, 0.04)",
                       padding: "4px 10px",
                       borderRadius: "4px",
                     }}
@@ -130,7 +130,7 @@ export default function ProblemSection() {
                   style={{
                     fontSize: "1.2rem",
                     fontWeight: 700,
-                    color: "#1f2937",
+                    color: "#0e0f2e",
                     marginBottom: "10px",
                     letterSpacing: "-0.015em",
                   }}
@@ -154,28 +154,28 @@ export default function ProblemSection() {
                   sx={{
                     mt: "auto",
                     pt: 2,
-                    borderTop: "1px solid rgba(120, 83, 40, 0.06)",
+                    borderTop: "1px solid rgba(23, 23, 84, 0.06)",
                     display: "flex",
                     alignItems: "flex-start",
                     gap: 1.2,
                   }}
                 >
                   <CheckCircleOutlinedIcon
-                    sx={{ fontSize: 18, color: "#047857", mt: 0.3, flexShrink: 0 }}
+                    sx={{ fontSize: 18, color: "#4338ca", mt: 0.3, flexShrink: 0 }}
                   />
                   <div>
                     <span
                       style={{
                         fontSize: "0.76rem",
                         fontWeight: 700,
-                        color: "#047857",
+                        color: "#4338ca",
                         textTransform: "uppercase",
                         letterSpacing: "0.04em",
                         display: "block",
                         marginBottom: "2px",
                       }}
                     >
-                      The PropFlow Difference
+                      The Bravik AI Difference
                     </span>
                     <p
                       style={{
@@ -202,8 +202,8 @@ export default function ProblemSection() {
               p: { xs: 3, md: 4 },
               borderRadius: "14px",
               background:
-                "linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(255, 253, 249, 0.8) 100%)",
-              border: "1px solid rgba(16, 185, 129, 0.2)",
+                "linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(251, 251, 255, 0.8) 100%)",
+              border: "1px solid rgba(99, 102, 241, 0.2)",
               display: "flex",
               flexDirection: { xs: "column", md: "row" },
               alignItems: { xs: "flex-start", md: "center" },
@@ -216,7 +216,7 @@ export default function ProblemSection() {
                 style={{
                   fontSize: "1.1rem",
                   fontWeight: 700,
-                  color: "#111827",
+                  color: "#0e0f2e",
                   marginBottom: "6px",
                 }}
               >
@@ -231,7 +231,7 @@ export default function ProblemSection() {
                   margin: 0,
                 }}
               >
-                PropFlow handles the early conversational heavy lifting, collects requirements, and puts buyer details right into
+                Bravik AI handles the early conversational heavy lifting, collects requirements, and puts buyer details right into
                 your hands when it is time to close.
               </p>
             </Box>
@@ -245,12 +245,12 @@ export default function ProblemSection() {
                   px: 2,
                   py: 1,
                   borderRadius: "8px",
-                  background: "rgba(120, 83, 40, 0.04)",
-                  border: "1px solid rgba(120, 83, 40, 0.08)",
+                  background: "rgba(23, 23, 84, 0.04)",
+                  border: "1px solid rgba(23, 23, 84, 0.08)",
                 }}
               >
-                <SpeedIcon sx={{ fontSize: 18, color: "#047857" }} />
-                <span style={{ fontSize: "0.82rem", fontWeight: 600, color: "#111827" }}>
+                <SpeedIcon sx={{ fontSize: 18, color: "#4338ca" }} />
+                <span style={{ fontSize: "0.82rem", fontWeight: 600, color: "#0e0f2e" }}>
                   Replies While You&apos;re Busy
                 </span>
               </Box>
@@ -262,12 +262,12 @@ export default function ProblemSection() {
                   px: 2,
                   py: 1,
                   borderRadius: "8px",
-                  background: "rgba(120, 83, 40, 0.04)",
-                  border: "1px solid rgba(120, 83, 40, 0.08)",
+                  background: "rgba(23, 23, 84, 0.04)",
+                  border: "1px solid rgba(23, 23, 84, 0.08)",
                 }}
               >
-                <ShieldOutlinedIcon sx={{ fontSize: 18, color: "#047857" }} />
-                <span style={{ fontSize: "0.82rem", fontWeight: 600, color: "#111827" }}>
+                <ShieldOutlinedIcon sx={{ fontSize: 18, color: "#4338ca" }} />
+                <span style={{ fontSize: "0.82rem", fontWeight: 600, color: "#0e0f2e" }}>
                   Private Inventory
                 </span>
               </Box>

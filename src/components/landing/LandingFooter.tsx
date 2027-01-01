@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Box from "@mui/material/Box";
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import { BrandMark } from "./BrandMark";
 
 export default function LandingFooter() {
   const currentYear = new Date().getFullYear();
@@ -12,8 +12,8 @@ export default function LandingFooter() {
     <Box
       component="footer"
       sx={{
-        borderTop: "1px solid rgba(120, 83, 40, 0.08)",
-        background: "#fdf3e7",
+        borderTop: "1px solid rgba(23, 23, 84, 0.08)",
+        background: "#eef0fb",
         pt: 8,
         pb: 6,
         px: { xs: 2.5, md: 4 },
@@ -40,29 +40,16 @@ export default function LandingFooter() {
                 mb: 2,
               }}
             >
-              <Box
-                sx={{
-                  width: 34,
-                  height: 34,
-                  borderRadius: "8px",
-                  background: "linear-gradient(135deg, #10b981 0%, #059669 100%)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  color: "#ffffff",
-                }}
-              >
-                <WhatsAppIcon sx={{ fontSize: 20 }} />
-              </Box>
+              <BrandMark size={34} />
               <span
                 style={{
                   fontSize: "1.25rem",
                   fontWeight: 800,
                   letterSpacing: "-0.03em",
-                  color: "#1f2937",
+                  color: "#0e0f2e",
                 }}
               >
-                Prop<span style={{ color: "#047857" }}>Flow</span>
+                Bravik <span style={{ color: "#4338ca" }}>AI</span>
               </span>
             </Box>
 
@@ -98,7 +85,7 @@ export default function LandingFooter() {
                 fontWeight: 700,
                 letterSpacing: "0.08em",
                 textTransform: "uppercase",
-                color: "#111827",
+                color: "#0e0f2e",
                 marginBottom: "16px",
               }}
             >
@@ -109,7 +96,7 @@ export default function LandingFooter() {
                 { label: "Platform Overview", href: "#platform" },
                 { label: "How It Works", href: "#how-it-works" },
                 { label: "The AI Advantage", href: "#ai-advantage" },
-                { label: "Why PropFlow", href: "#why-propflow" },
+                { label: "Why Bravik AI", href: "#why-bravik" },
                 { label: "Frequently Asked Questions", href: "#faq" },
               ].map((link) => (
                 <a
@@ -121,7 +108,7 @@ export default function LandingFooter() {
                     textDecoration: "none",
                     transition: "color 0.18s ease",
                   }}
-                  onMouseEnter={(e) => (e.currentTarget.style.color = "#111827")}
+                  onMouseEnter={(e) => (e.currentTarget.style.color = "#0e0f2e")}
                   onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
                 >
                   {link.label}
@@ -138,7 +125,7 @@ export default function LandingFooter() {
                 fontWeight: 700,
                 letterSpacing: "0.08em",
                 textTransform: "uppercase",
-                color: "#111827",
+                color: "#0e0f2e",
                 marginBottom: "16px",
               }}
             >
@@ -153,7 +140,7 @@ export default function LandingFooter() {
                   textDecoration: "none",
                   transition: "color 0.18s ease",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#111827")}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "#0e0f2e")}
                 onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
               >
                 Dealer Log In
@@ -166,7 +153,7 @@ export default function LandingFooter() {
                   textDecoration: "none",
                   transition: "color 0.18s ease",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#111827")}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "#0e0f2e")}
                 onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
               >
                 Register Account
@@ -179,7 +166,7 @@ export default function LandingFooter() {
                   textDecoration: "none",
                   transition: "color 0.18s ease",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#111827")}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "#0e0f2e")}
                 onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
               >
                 Privacy Policy
@@ -195,7 +182,7 @@ export default function LandingFooter() {
                 fontWeight: 700,
                 letterSpacing: "0.08em",
                 textTransform: "uppercase",
-                color: "#111827",
+                color: "#0e0f2e",
                 marginBottom: "16px",
               }}
             >
@@ -212,7 +199,7 @@ export default function LandingFooter() {
                 gap: "12px",
               }}
             >
-              <strong style={{ color: "#1f2937" }}>PropertyFlow</strong>
+              <strong style={{ color: "#0e0f2e" }}>Bravik Technologies</strong>
               <span>
                 Park View Apartment Phase - 1,
                 <br />
@@ -220,7 +207,7 @@ export default function LandingFooter() {
               </span>
               <a
                 href="tel:+919650856160"
-                style={{ color: "#047857", textDecoration: "none" }}
+                style={{ color: "#4338ca", textDecoration: "none" }}
               >
                 +91 96508 56160
               </a>
@@ -232,7 +219,7 @@ export default function LandingFooter() {
         <Box
           sx={{
             pt: 4,
-            borderTop: "1px solid rgba(120, 83, 40, 0.05)",
+            borderTop: "1px solid rgba(23, 23, 84, 0.05)",
             display: "flex",
             flexDirection: { xs: "column", sm: "row" },
             alignItems: "center",
@@ -241,7 +228,7 @@ export default function LandingFooter() {
           }}
         >
           <span style={{ fontSize: "0.8rem", color: "#64748b" }}>
-            © {currentYear} PropFlow. All rights reserved. Built for professional
+            © {currentYear} Bravik Technologies. All rights reserved. Built for professional
             real-estate dealers.
           </span>
           <span style={{ fontSize: "0.8rem", color: "#64748b" }}>

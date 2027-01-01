@@ -89,7 +89,7 @@ export default function HeroSection() {
             style={{ margin: "0 auto 36px auto", textAlign: "center" }}
           >
             A late reply can send your buyer to the next dealer. You&apos;ve
-            already paid for that enquiry. PropFlow answers on your WhatsApp,
+            already paid for that enquiry. Bravik AI answers on your WhatsApp,
             asks what they need, sends matching properties from your own
             listings and saves the lead.
           </p>
@@ -153,7 +153,7 @@ export default function HeroSection() {
                     style={{
                       fontSize: "0.95rem",
                       fontWeight: 700,
-                      color: "#1f2937",
+                      color: "#0e0f2e",
                       whiteSpace: "nowrap",
                       overflow: "hidden",
                       textOverflow: "ellipsis",
@@ -170,14 +170,14 @@ export default function HeroSection() {
                     display: "block",
                   }}
                 >
-                  PropFlow Assistant • Online
+                  Bravik AI Assistant • Online
                 </span>
               </Box>
               <span
                 style={{
                   fontSize: "0.68rem",
                   color: "#526072",
-                  background: "rgba(120, 83, 40, 0.05)",
+                  background: "rgba(23, 23, 84, 0.05)",
                   padding: "3px 8px",
                   borderRadius: "4px",
                 }}
@@ -196,7 +196,7 @@ export default function HeroSection() {
                 </div>
               </Box>
 
-              {/* Message 2: PropFlow Bot Clarification */}
+              {/* Message 2: Bravik AI Bot Clarification */}
               {activeStep >= 1 && (
                 <Box className="pf-wa-msg pf-wa-msg-bot pf-animate-fade-in">
                   <p>
@@ -253,7 +253,7 @@ export default function HeroSection() {
                         style={{
                           fontSize: "0.7rem",
                           fontWeight: 700,
-                          color: "#047857",
+                          color: "#4338ca",
                           textTransform: "uppercase",
                           letterSpacing: "0.04em",
                         }}
@@ -263,7 +263,7 @@ export default function HeroSection() {
                       <h4
                         style={{
                           fontSize: "0.92rem",
-                          color: "#111827",
+                          color: "#0e0f2e",
                           fontWeight: 700,
                           margin: "2px 0 0 0",
                         }}
@@ -275,7 +275,7 @@ export default function HeroSection() {
                       style={{
                         fontSize: "0.92rem",
                         fontWeight: 800,
-                        color: "#111827",
+                        color: "#0e0f2e",
                       }}
                     >
                       ₹58.5 L
@@ -299,7 +299,7 @@ export default function HeroSection() {
                       alignItems: "center",
                       justifyContent: "space-between",
                       pt: 1,
-                      borderTop: "1px solid rgba(120, 83, 40, 0.08)",
+                      borderTop: "1px solid rgba(23, 23, 84, 0.08)",
                     }}
                   >
                     <span style={{ fontSize: "0.72rem", color: "#128c7e" }}>
@@ -333,7 +333,7 @@ export default function HeroSection() {
             </Box>
           </Box>
 
-          {/* Right: PropFlow Dealer Cockpit & Matching Engine */}
+          {/* Right: Bravik AI Dealer Cockpit & Matching Engine */}
           <Box className="pf-engine-window">
             {/* Window Header */}
             <Box className="pf-engine-header">
@@ -343,19 +343,19 @@ export default function HeroSection() {
                     width: 10,
                     height: 10,
                     borderRadius: "50%",
-                    background: "#10b981",
-                    boxShadow: "0 0 8px #10b981",
+                    background: "#6366f1",
+                    boxShadow: "0 0 8px #6366f1",
                   }}
                 />
                 <span
                   style={{
                     fontSize: "0.85rem",
                     fontWeight: 700,
-                    color: "#1f2937",
+                    color: "#0e0f2e",
                     letterSpacing: "-0.01em",
                   }}
                 >
-                  PropFlow Matching Engine
+                  Bravik AI Matching Engine
                 </span>
               </Box>
               <div className="pf-badge-live">
@@ -383,15 +383,15 @@ export default function HeroSection() {
                     style={{
                       background:
                         activeStep === step.id
-                          ? "rgba(16, 185, 129, 0.15)"
-                          : "rgba(120, 83, 40, 0.03)",
+                          ? "rgba(99, 102, 241, 0.15)"
+                          : "rgba(23, 23, 84, 0.03)",
                       border:
                         activeStep === step.id
-                          ? "1px solid rgba(16, 185, 129, 0.4)"
-                          : "1px solid rgba(120, 83, 40, 0.06)",
+                          ? "1px solid rgba(99, 102, 241, 0.4)"
+                          : "1px solid rgba(23, 23, 84, 0.06)",
                       borderRadius: "8px",
                       padding: "8px 6px",
-                      color: activeStep === step.id ? "#047857" : "#526072",
+                      color: activeStep === step.id ? "#4338ca" : "#526072",
                       cursor: "pointer",
                       textAlign: "center",
                       transition: "all 0.2s ease",
@@ -441,7 +441,7 @@ export default function HeroSection() {
                     style={{
                       fontSize: "0.88rem",
                       fontWeight: 600,
-                      color: "#1f2937",
+                      color: "#0e0f2e",
                       margin: 0,
                     }}
                   >
@@ -471,13 +471,13 @@ export default function HeroSection() {
                     >
                       Buyer Requirements Extracted
                     </span>
-                    <TuneIcon sx={{ fontSize: 16, color: "#047857" }} />
+                    <TuneIcon sx={{ fontSize: 16, color: "#4338ca" }} />
                   </Box>
                   <Box sx={{ display: "flex", flexWrap: "wrap", gap: 0.8 }}>
                     <span
                       style={{
                         fontSize: "0.75rem",
-                        background: "rgba(120, 83, 40, 0.06)",
+                        background: "rgba(23, 23, 84, 0.06)",
                         padding: "3px 8px",
                         borderRadius: "4px",
                         color: "#334155",
@@ -488,7 +488,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.75rem",
-                        background: "rgba(120, 83, 40, 0.06)",
+                        background: "rgba(23, 23, 84, 0.06)",
                         padding: "3px 8px",
                         borderRadius: "4px",
                         color: "#334155",
@@ -499,7 +499,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.75rem",
-                        background: "rgba(120, 83, 40, 0.06)",
+                        background: "rgba(23, 23, 84, 0.06)",
                         padding: "3px 8px",
                         borderRadius: "4px",
                         color: "#334155",
@@ -510,7 +510,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.75rem",
-                        background: "rgba(120, 83, 40, 0.06)",
+                        background: "rgba(23, 23, 84, 0.06)",
                         padding: "3px 8px",
                         borderRadius: "4px",
                         color: "#334155",
@@ -546,7 +546,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.72rem",
-                        color: "#047857",
+                        color: "#4338ca",
                         fontWeight: 700,
                       }}
                     >
@@ -567,8 +567,8 @@ export default function HeroSection() {
                     sx={{
                       p: 1,
                       borderRadius: "6px",
-                      background: "rgba(16, 185, 129, 0.08)",
-                      border: "1px solid rgba(16, 185, 129, 0.2)",
+                      background: "rgba(99, 102, 241, 0.08)",
+                      border: "1px solid rgba(99, 102, 241, 0.2)",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "space-between",
@@ -578,7 +578,7 @@ export default function HeroSection() {
                       style={{
                         fontSize: "0.78rem",
                         fontWeight: 600,
-                        color: "#111827",
+                        color: "#0e0f2e",
                       }}
                     >
                       Unit #B-1402 • Apex Elegance
@@ -586,7 +586,7 @@ export default function HeroSection() {
                     <span
                       style={{
                         fontSize: "0.72rem",
-                        color: "#047857",
+                        color: "#4338ca",
                         fontWeight: 700,
                       }}
                     >
@@ -648,7 +648,7 @@ export default function HeroSection() {
                 sx={{
                   pt: 1.5,
                   mt: "auto",
-                  borderTop: "1px solid rgba(120, 83, 40, 0.06)",
+                  borderTop: "1px solid rgba(23, 23, 84, 0.06)",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "space-between",

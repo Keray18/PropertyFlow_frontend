@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { Space_Grotesk } from "next/font/google";
 import "./landing.css";
 import {
   LandingNavbar,
@@ -18,9 +19,11 @@ import {
   LandingFooter,
 } from "@/components/landing";
 
+const displayFont = Space_Grotesk({ subsets: ["latin"], variable: "--font-display" });
+
 export default function LandingClient() {
   return (
-    <div className="pf-landing-root">
+    <div className={`pf-landing-root ${displayFont.variable}`}>
       <LandingNavbar />
       <main>
         <HeroSection />

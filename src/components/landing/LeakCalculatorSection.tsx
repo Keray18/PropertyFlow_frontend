@@ -32,7 +32,7 @@ function Slider({
         <label htmlFor={id} style={{ fontSize: "0.92rem", color: "#3f4b5c" }}>
           {label}
         </label>
-        <strong style={{ color: "#1f2937", whiteSpace: "nowrap" }}>
+        <strong style={{ color: "#0e0f2e", whiteSpace: "nowrap" }}>
           {value}
           {suffix}
         </strong>
@@ -44,7 +44,7 @@ function Slider({
         max={max}
         value={value}
         onChange={(e) => onChange(Number(e.target.value))}
-        style={{ width: "100%", accentColor: "#047857", cursor: "pointer" }}
+        style={{ width: "100%", accentColor: "#4338ca", cursor: "pointer" }}
       />
     </Box>
   );
@@ -123,7 +123,7 @@ export default function LeakCalculatorSection() {
               >
                 {missedPerMonth}
               </output>
-              <p style={{ color: "#1f2937", fontWeight: 600, margin: "12px 0 4px" }}>
+              <p style={{ color: "#0e0f2e", fontWeight: 600, margin: "12px 0 4px" }}>
                 buyers a month left waiting
               </p>
               <p style={{ color: "#526072", fontSize: "0.85rem", margin: "0 0 20px" }}>

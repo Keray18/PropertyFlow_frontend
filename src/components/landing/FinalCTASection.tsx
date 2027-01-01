@@ -25,11 +25,11 @@ export default function FinalCTASection() {
               position: "relative",
               borderRadius: "24px",
               background:
-                "linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(255, 253, 249, 0.95) 50%, rgba(255, 253, 249, 0.98) 100%)",
-              border: "1px solid rgba(16, 185, 129, 0.35)",
+                "linear-gradient(135deg, rgba(99, 102, 241, 0.12) 0%, rgba(251, 251, 255, 0.95) 50%, rgba(251, 251, 255, 0.98) 100%)",
+              border: "1px solid rgba(99, 102, 241, 0.35)",
               p: { xs: 4, sm: 6, md: 8 },
               textAlign: "center",
-              boxShadow: "0 25px 60px -15px rgba(120, 83, 40, 0.144)",
+              boxShadow: "0 25px 60px -15px rgba(23, 23, 84, 0.144)",
               overflow: "hidden",
             }}
           >
@@ -43,7 +43,7 @@ export default function FinalCTASection() {
                 width: "500px",
                 height: "350px",
                 background:
-                  "radial-gradient(circle, rgba(16, 185, 129, 0.2) 0%, transparent 70%)",
+                  "radial-gradient(circle, rgba(99, 102, 241, 0.2) 0%, transparent 70%)",
                 pointerEvents: "none",
               }}
             />
@@ -113,23 +113,23 @@ export default function FinalCTASection() {
                 gap: { xs: 2, sm: 3 },
                 flexWrap: "wrap",
                 pt: 2,
-                borderTop: "1px solid rgba(120, 83, 40, 0.08)",
+                borderTop: "1px solid rgba(23, 23, 84, 0.08)",
               }}
             >
               <Box sx={{ display: "flex", alignItems: "center", gap: 0.8 }}>
-                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#047857" }} />
+                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#4338ca" }} />
                 <span style={{ fontSize: "0.82rem", color: "#3f4b5c" }}>
                   Hindi, English &amp; Hinglish
                 </span>
               </Box>
               <Box sx={{ display: "flex", alignItems: "center", gap: 0.8 }}>
-                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#047857" }} />
+                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#4338ca" }} />
                 <span style={{ fontSize: "0.82rem", color: "#3f4b5c" }}>
                   Official Meta Cloud API
                 </span>
               </Box>
               <Box sx={{ display: "flex", alignItems: "center", gap: 0.8 }}>
-                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#047857" }} />
+                <CheckCircleOutlinedIcon sx={{ fontSize: 16, color: "#4338ca" }} />
                 <span style={{ fontSize: "0.82rem", color: "#3f4b5c" }}>
                   100% Private Dealer Inventory
                 </span>

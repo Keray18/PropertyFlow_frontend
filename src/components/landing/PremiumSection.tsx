@@ -10,7 +10,7 @@ import { Reveal } from "./animations";
 export default function PremiumSection() {
   const metrics = [
     {
-      icon: <BoltIcon sx={{ fontSize: 26, color: "#047857" }} />,
+      icon: <BoltIcon sx={{ fontSize: 26, color: "#4338ca" }} />,
       value: "24/7",
       label: "Enquiry Cover",
       detail: "Buyers get a reply even when you are busy or asleep",
@@ -38,12 +38,12 @@ export default function PremiumSection() {
               position: "relative",
               borderRadius: "20px",
               background:
-                "linear-gradient(180deg, rgba(255, 253, 249, 0.95) 0%, rgba(255, 253, 249, 0.98) 100%)",
-              border: "1px solid rgba(120, 83, 40, 0.09)",
+                "linear-gradient(180deg, rgba(251, 251, 255, 0.95) 0%, rgba(251, 251, 255, 0.98) 100%)",
+              border: "1px solid rgba(23, 23, 84, 0.09)",
               p: { xs: 4, md: 7 },
               textAlign: "center",
               overflow: "hidden",
-              boxShadow: "0 25px 50px -12px rgba(120, 83, 40, 0.126)",
+              boxShadow: "0 25px 50px -12px rgba(23, 23, 84, 0.126)",
             }}
           >
             {/* Subtle radial emerald highlight */}
@@ -56,7 +56,7 @@ export default function PremiumSection() {
                 width: "600px",
                 height: "250px",
                 background:
-                  "radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, transparent 70%)",
+                  "radial-gradient(circle, rgba(99, 102, 241, 0.12) 0%, transparent 70%)",
                 pointerEvents: "none",
               }}
             />
@@ -79,7 +79,7 @@ export default function PremiumSection() {
               }}
             >
               &ldquo;Real estate rewards relationships, responsiveness, and
-              timing. PropFlow gives ambitious professionals a smarter way to
+              timing. Bravik AI gives ambitious professionals a smarter way to
               manage the conversations behind every opportunity.&rdquo;
             </p>
 
@@ -90,7 +90,7 @@ export default function PremiumSection() {
                 gridTemplateColumns: { xs: "1fr", md: "repeat(3, 1fr)" },
                 gap: 3,
                 pt: 4,
-                borderTop: "1px solid rgba(120, 83, 40, 0.08)",
+                borderTop: "1px solid rgba(23, 23, 84, 0.08)",
               }}
             >
               {metrics.map((item) => (
@@ -108,7 +108,7 @@ export default function PremiumSection() {
                       width: 50,
                       height: 50,
                       borderRadius: "12px",
-                      background: "rgba(120, 83, 40, 0.04)",
+                      background: "rgba(23, 23, 84, 0.04)",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
@@ -122,7 +122,7 @@ export default function PremiumSection() {
                     style={{
                       fontSize: "2.2rem",
                       fontWeight: 800,
-                      color: "#111827",
+                      color: "#0e0f2e",
                       letterSpacing: "-0.03em",
                       marginBottom: "6px",
                     }}

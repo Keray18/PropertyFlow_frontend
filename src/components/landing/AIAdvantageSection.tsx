@@ -14,27 +14,27 @@ export default function AIAdvantageSection() {
     {
       aspect: "Understanding Complex Queries",
       basic: "Fails on natural phrasing. Requires strict keywords like 'TYPE 1 FOR 2BHK'.",
-      propflow: "Understands conversational nuances: 'looking for 2 bhk around 60-65L in sector 75 ready to move'.",
+      bravik: "Understands conversational nuances: 'looking for 2 bhk around 60-65L in sector 75 ready to move'.",
     },
     {
       aspect: "Inventory Matching Authority",
       basic: "Sends static PDF catalogs or generic links that buyers must scroll through themselves.",
-      propflow: "Deterministic matching queries your active database for exact matches based on verified parameters.",
+      bravik: "Deterministic matching queries your active database for exact matches based on verified parameters.",
     },
     {
       aspect: "Guardrails & Hallucination Prevention",
       basic: "Generative LLM chatbots often invent fake addresses, prices, or amenities without verification.",
-      propflow: "LLM handles conversation only. The authoritative backend matchingService controls all property data.",
+      bravik: "LLM handles conversation only. The authoritative backend matchingService controls all property data.",
     },
     {
       aspect: "Lead Prioritization & Context",
       basic: "Dumps raw chat notifications without structured data or qualification intent.",
-      propflow: "Extracts budget, configuration, timeline, and urgency into structured CRM leads with visit requests flagged.",
+      bravik: "Extracts budget, configuration, timeline, and urgency into structured CRM leads with visit requests flagged.",
     },
     {
       aspect: "Handover to You",
       basic: "All-or-nothing bots that lock you out or annoy buyers with robotic loops.",
-      propflow: "When a buyer asks for a visit or a call, the bot stops and the lead is marked for you.",
+      bravik: "When a buyer asks for a visit or a call, the bot stops and the lead is marked for you.",
     },
   ];
 
@@ -61,7 +61,7 @@ export default function AIAdvantageSection() {
             >
               Indian real estate sales require understanding colloquial budgets,
               micro-market locations, and buyer nuances. Generic chatbots
-              frustrate buyers; PropFlow understands them.
+              frustrate buyers; Bravik AI understands them.
             </p>
           </Box>
         </Reveal>
@@ -71,12 +71,12 @@ export default function AIAdvantageSection() {
           <Box
             sx={{
               background:
-                "linear-gradient(135deg, rgba(255, 253, 249, 0.9) 0%, rgba(255, 253, 249, 0.95) 100%)",
-              border: "1px solid rgba(16, 185, 129, 0.25)",
+                "linear-gradient(135deg, rgba(251, 251, 255, 0.9) 0%, rgba(251, 251, 255, 0.95) 100%)",
+              border: "1px solid rgba(99, 102, 241, 0.25)",
               borderRadius: "16px",
               p: { xs: 3, md: 4.5 },
               mb: 5,
-              boxShadow: "0 20px 40px rgba(120, 83, 40, 0.072)",
+              boxShadow: "0 20px 40px rgba(23, 23, 84, 0.072)",
             }}
           >
             <Box
@@ -94,7 +94,7 @@ export default function AIAdvantageSection() {
                     display: "inline-flex",
                     alignItems: "center",
                     gap: 1,
-                    color: "#047857",
+                    color: "#4338ca",
                     fontSize: "0.82rem",
                     fontWeight: 700,
                     textTransform: "uppercase",
@@ -108,7 +108,7 @@ export default function AIAdvantageSection() {
                   style={{
                     fontSize: "1.45rem",
                     fontWeight: 700,
-                    color: "#111827",
+                    color: "#0e0f2e",
                     marginBottom: "12px",
                     lineHeight: 1.3,
                   }}
@@ -128,7 +128,7 @@ export default function AIAdvantageSection() {
                   We never let an AI model fabricate property listings.
                   BuyerBot&apos;s role is strictly conversational: it engages the
                   buyer naturally, clarifies their intent, and passes extracted
-                  criteria to PropFlow&apos;s deterministic matching engine.
+                  criteria to Bravik AI&apos;s deterministic matching engine.
                   Only real, active listings from your workspace are ever
                   recommended.
                 </p>
@@ -140,8 +140,8 @@ export default function AIAdvantageSection() {
                   sx={{
                     p: 2.2,
                     borderRadius: "10px",
-                    background: "rgba(120, 83, 40, 0.03)",
-                    border: "1px solid rgba(120, 83, 40, 0.08)",
+                    background: "rgba(23, 23, 84, 0.03)",
+                    border: "1px solid rgba(23, 23, 84, 0.08)",
                     display: "flex",
                     alignItems: "flex-start",
                     gap: 1.8,
@@ -167,7 +167,7 @@ export default function AIAdvantageSection() {
                       style={{
                         fontSize: "0.98rem",
                         fontWeight: 700,
-                        color: "#111827",
+                        color: "#0e0f2e",
                         margin: "0 0 4px 0",
                       }}
                     >
@@ -191,8 +191,8 @@ export default function AIAdvantageSection() {
                   sx={{
                     p: 2.2,
                     borderRadius: "10px",
-                    background: "rgba(16, 185, 129, 0.08)",
-                    border: "1px solid rgba(16, 185, 129, 0.3)",
+                    background: "rgba(99, 102, 241, 0.08)",
+                    border: "1px solid rgba(99, 102, 241, 0.3)",
                     display: "flex",
                     alignItems: "flex-start",
                     gap: 1.8,
@@ -203,11 +203,11 @@ export default function AIAdvantageSection() {
                       width: 40,
                       height: 40,
                       borderRadius: "8px",
-                      background: "rgba(16, 185, 129, 0.18)",
+                      background: "rgba(99, 102, 241, 0.18)",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
-                      color: "#047857",
+                      color: "#4338ca",
                       flexShrink: 0,
                     }}
                   >
@@ -218,7 +218,7 @@ export default function AIAdvantageSection() {
                       style={{
                         fontSize: "0.98rem",
                         fontWeight: 700,
-                        color: "#111827",
+                        color: "#0e0f2e",
                         margin: "0 0 4px 0",
                       }}
                     >
@@ -257,8 +257,8 @@ export default function AIAdvantageSection() {
               sx={{
                 display: "grid",
                 gridTemplateColumns: { xs: "1fr", md: "1.2fr 1.4fr 1.4fr" },
-                borderBottom: "1px solid rgba(120, 83, 40, 0.08)",
-                background: "rgba(120, 83, 40, 0.02)",
+                borderBottom: "1px solid rgba(23, 23, 84, 0.08)",
+                background: "rgba(23, 23, 84, 0.02)",
                 p: { xs: 2, md: 3 },
                 fontWeight: 700,
               }}
@@ -270,9 +270,9 @@ export default function AIAdvantageSection() {
                 <CloseIcon sx={{ fontSize: 16 }} />
                 <span>Basic Auto-Reply / Dumb Bot</span>
               </Box>
-              <Box sx={{ color: "#047857", fontSize: "0.88rem", display: "flex", alignItems: "center", gap: 1, mt: { xs: 1, md: 0 } }}>
+              <Box sx={{ color: "#4338ca", fontSize: "0.88rem", display: "flex", alignItems: "center", gap: 1, mt: { xs: 1, md: 0 } }}>
                 <CheckIcon sx={{ fontSize: 16 }} />
-                <span>PropFlow AI Sales Assistant</span>
+                <span>Bravik AI AI Sales Assistant</span>
               </Box>
             </Box>
 
@@ -286,15 +286,15 @@ export default function AIAdvantageSection() {
                   p: { xs: 2.5, md: 3 },
                   borderBottom:
                     idx < comparisonRows.length - 1
-                      ? "1px solid rgba(120, 83, 40, 0.04)"
+                      ? "1px solid rgba(23, 23, 84, 0.04)"
                       : "none",
                   gap: { xs: 1.5, md: 2 },
                   "&:hover": {
-                    background: "rgba(120, 83, 40, 0.015)",
+                    background: "rgba(23, 23, 84, 0.015)",
                   },
                 }}
               >
-                <div style={{ fontWeight: 600, color: "#111827", fontSize: "0.92rem" }}>
+                <div style={{ fontWeight: 600, color: "#0e0f2e", fontSize: "0.92rem" }}>
                   {row.aspect}
                 </div>
                 <div style={{ color: "#526072", fontSize: "0.86rem", lineHeight: 1.55 }}>
@@ -302,8 +302,8 @@ export default function AIAdvantageSection() {
                   {row.basic}
                 </div>
                 <div style={{ color: "#334155", fontSize: "0.86rem", lineHeight: 1.55 }}>
-                  <span style={{ display: "inline-block", color: "#047857", marginRight: "6px" }}>✓</span>
-                  {row.propflow}
+                  <span style={{ display: "inline-block", color: "#4338ca", marginRight: "6px" }}>✓</span>
+                  {row.bravik}
                 </div>
               </Box>
             ))}

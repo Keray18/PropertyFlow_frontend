@@ -9,7 +9,7 @@ import Drawer from "@mui/material/Drawer";
 import MenuIcon from "@mui/icons-material/Menu";
 import CloseIcon from "@mui/icons-material/Close";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import { BrandMark } from "./BrandMark";
 
 export default function LandingNavbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -27,7 +27,7 @@ export default function LandingNavbar() {
     { label: "Platform", href: "#platform" },
     { label: "How It Works", href: "#how-it-works" },
     { label: "The AI Advantage", href: "#ai-advantage" },
-    { label: "Why PropFlow", href: "#why-propflow" },
+    { label: "Why Bravik AI", href: "#why-bravik" },
     { label: "FAQ", href: "#faq" },
   ];
 
@@ -44,10 +44,10 @@ export default function LandingNavbar() {
         display: "flex",
         alignItems: "center",
         transition: "all 0.25s ease-in-out",
-        backgroundColor: scrolled ? "rgba(255, 253, 249, 0.88)" : "transparent",
+        backgroundColor: scrolled ? "rgba(251, 251, 255, 0.88)" : "transparent",
         backdropFilter: scrolled ? "blur(14px)" : "none",
         borderBottom: scrolled
-          ? "1px solid rgba(120, 83, 40, 0.08)"
+          ? "1px solid rgba(23, 23, 84, 0.08)"
           : "1px solid transparent",
         px: { xs: 2.5, md: 4 },
       }}
@@ -72,21 +72,7 @@ export default function LandingNavbar() {
             textDecoration: "none",
           }}
         >
-          <Box
-            sx={{
-              width: 38,
-              height: 38,
-              borderRadius: "10px",
-              background: "linear-gradient(135deg, #10b981 0%, #059669 100%)",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              boxShadow: "0 0 16px rgba(16, 185, 129, 0.35)",
-              color: "#ffffff",
-            }}
-          >
-            <WhatsAppIcon sx={{ fontSize: 22 }} />
-          </Box>
+          <BrandMark size={38} />
           <Box sx={{ display: "flex", flexDirection: "column" }}>
             <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
               <span
@@ -94,25 +80,10 @@ export default function LandingNavbar() {
                   fontSize: "1.28rem",
                   fontWeight: 800,
                   letterSpacing: "-0.03em",
-                  color: "#1f2937",
+                  color: "#0e0f2e",
                 }}
               >
-                Prop<span style={{ color: "#047857" }}>Flow</span>
-              </span>
-              <span
-                style={{
-                  fontSize: "0.68rem",
-                  fontWeight: 700,
-                  letterSpacing: "0.06em",
-                  color: "#047857",
-                  background: "rgba(16, 185, 129, 0.12)",
-                  border: "1px solid rgba(16, 185, 129, 0.3)",
-                  padding: "1px 6px",
-                  borderRadius: "4px",
-                  textTransform: "uppercase",
-                }}
-              >
-                AI Sales
+                Bravik <span style={{ color: "#4338ca" }}>AI</span>
               </span>
             </Box>
           </Box>
@@ -138,7 +109,7 @@ export default function LandingNavbar() {
                 textDecoration: "none",
                 transition: "color 0.18s ease",
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.color = "#111827")}
+              onMouseEnter={(e) => (e.currentTarget.style.color = "#0e0f2e")}
               onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
             >
               {link.label}
@@ -198,8 +169,8 @@ export default function LandingNavbar() {
           sx={{
             "& .MuiDrawer-paper": {
               width: "280px",
-              backgroundColor: "#fffaf3",
-              borderLeft: "1px solid rgba(120, 83, 40, 0.1)",
+              backgroundColor: "#f7f8fd",
+              borderLeft: "1px solid rgba(23, 23, 84, 0.1)",
               p: 3,
               display: "flex",
               flexDirection: "column",
@@ -217,28 +188,15 @@ export default function LandingNavbar() {
               }}
             >
               <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
-                <Box
-                  sx={{
-                    width: 32,
-                    height: 32,
-                    borderRadius: "8px",
-                    background: "linear-gradient(135deg, #10b981, #059669)",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    color: "#ffffff",
-                  }}
-                >
-                  <WhatsAppIcon sx={{ fontSize: 18 }} />
-                </Box>
+                <BrandMark size={32} />
                 <span
                   style={{
                     fontSize: "1.15rem",
                     fontWeight: 700,
-                    color: "#111827",
+                    color: "#0e0f2e",
                   }}
                 >
-                  Prop<span style={{ color: "#047857" }}>Flow</span>
+                  Bravik <span style={{ color: "#4338ca" }}>AI</span>
                 </span>
               </Box>
               <IconButton
@@ -281,13 +239,13 @@ export default function LandingNavbar() {
               fullWidth
               sx={{
                 color: "#334155",
-                borderColor: "rgba(120, 83, 40, 0.15)",
+                borderColor: "rgba(23, 23, 84, 0.15)",
                 textTransform: "none",
                 fontWeight: 600,
                 py: 1.2,
                 "&:hover": {
-                  borderColor: "rgba(120, 83, 40, 0.3)",
-                  backgroundColor: "rgba(120, 83, 40, 0.04)",
+                  borderColor: "rgba(23, 23, 84, 0.3)",
+                  backgroundColor: "rgba(23, 23, 84, 0.04)",
                 },
               }}
             >
@@ -300,11 +258,11 @@ export default function LandingNavbar() {
               fullWidth
               endIcon={<ArrowForwardIcon />}
               sx={{
-                background: "linear-gradient(135deg, #10b981 0%, #059669 100%)",
+                background: "linear-gradient(135deg, #6366f1 0%, #4f46e5 100%)",
                 textTransform: "none",
                 fontWeight: 600,
                 py: 1.2,
-                boxShadow: "0 4px 16px rgba(16, 185, 129, 0.35)",
+                boxShadow: "0 4px 16px rgba(99, 102, 241, 0.35)",
               }}
             >
               Get Started

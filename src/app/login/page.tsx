@@ -81,7 +81,7 @@ export default function LoginPage() {
             <WhatsAppIcon sx={{ color: "primary.main", fontSize: 36 }} />
             <Box>
               <Typography variant="h5" sx={{ fontWeight: 700 }}>
-                PropFlow
+                Bravik AI
               </Typography>
               <Typography variant="body2" color="text.secondary">
                 Dealer Login

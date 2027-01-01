@@ -13,7 +13,7 @@ import { Reveal } from "./animations";
 export default function DealerSection() {
   const pillars = [
     {
-      icon: <BusinessOutlinedIcon sx={{ fontSize: 24, color: "#047857" }} />,
+      icon: <BusinessOutlinedIcon sx={{ fontSize: 24, color: "#4338ca" }} />,
       title: "Isolated Dealer Workspace",
       desc: "Your property listings are strictly private to your account. Unlike public portals, your inventory is never surfaced to competing brokers or pooled into a shared marketplace.",
     },
@@ -25,7 +25,7 @@ export default function DealerSection() {
     {
       icon: <GroupsOutlinedIcon sx={{ fontSize: 24, color: "#0369a1" }} />,
       title: "Exclusive Lead Ownership",
-      desc: "Every lead generated through your WhatsApp number belongs exclusively to you. PropFlow never distributes, resells, or auctions buyer enquiries to other parties.",
+      desc: "Every lead generated through your WhatsApp number belongs exclusively to you. Bravik AI never distributes, resells, or auctions buyer enquiries to other parties.",
     },
     {
       icon: <LockOutlinedIcon sx={{ fontSize: 24, color: "#a855f7" }} />,
@@ -35,7 +35,7 @@ export default function DealerSection() {
   ];
 
   return (
-    <Box component="section" id="why-propflow" className="pf-section">
+    <Box component="section" id="why-bravik" className="pf-section">
       <Box className="pf-container">
         {/* Section Header */}
         <Reveal>
@@ -51,7 +51,7 @@ export default function DealerSection() {
               className="pf-body-lead"
               style={{ margin: "0 auto", textAlign: "center" }}
             >
-              PropFlow is an operational infrastructure tool built for dealers,
+              Bravik AI is an operational infrastructure tool built for dealers,
               not a consumer property marketplace competing with you for buyer
               relationships.
             </p>
@@ -83,8 +83,8 @@ export default function DealerSection() {
                     width: 48,
                     height: 48,
                     borderRadius: "12px",
-                    background: "rgba(120, 83, 40, 0.04)",
-                    border: "1px solid rgba(120, 83, 40, 0.08)",
+                    background: "rgba(23, 23, 84, 0.04)",
+                    border: "1px solid rgba(23, 23, 84, 0.08)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -98,7 +98,7 @@ export default function DealerSection() {
                   style={{
                     fontSize: "1.2rem",
                     fontWeight: 700,
-                    color: "#1f2937",
+                    color: "#0e0f2e",
                     marginBottom: "10px",
                     letterSpacing: "-0.015em",
                   }}
@@ -138,12 +138,12 @@ export default function DealerSection() {
           >
             <Box sx={{ maxWidth: 650 }}>
               <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 1 }}>
-                <ShieldOutlinedIcon sx={{ fontSize: 20, color: "#047857" }} />
+                <ShieldOutlinedIcon sx={{ fontSize: 20, color: "#4338ca" }} />
                 <span
                   style={{
                     fontSize: "0.85rem",
                     fontWeight: 700,
-                    color: "#047857",
+                    color: "#4338ca",
                     textTransform: "uppercase",
                   }}
                 >
@@ -154,7 +154,7 @@ export default function DealerSection() {
                 style={{
                   fontSize: "1.18rem",
                   fontWeight: 700,
-                  color: "#111827",
+                  color: "#0e0f2e",
                   marginBottom: "8px",
                 }}
               >
@@ -169,7 +169,7 @@ export default function DealerSection() {
                 }}
               >
                 Your clients talk to your business. Your listings close under your
-                terms. PropFlow works silently behind your WhatsApp, giving you
+                terms. Bravik AI works silently behind your WhatsApp, giving you
                 an unfair operational advantage.
               </p>
             </Box>
@@ -196,11 +196,11 @@ export default function DealerSection() {
                     px: 2,
                     py: 1,
                     borderRadius: "6px",
-                    background: "rgba(120, 83, 40, 0.03)",
-                    border: "1px solid rgba(120, 83, 40, 0.06)",
+                    background: "rgba(23, 23, 84, 0.03)",
+                    border: "1px solid rgba(23, 23, 84, 0.06)",
                   }}
                 >
-                  <CheckCircleIcon sx={{ fontSize: 16, color: "#047857" }} />
+                  <CheckCircleIcon sx={{ fontSize: 16, color: "#4338ca" }} />
                   <span
                     style={{
                       fontSize: "0.82rem",

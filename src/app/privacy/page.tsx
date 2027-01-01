@@ -20,14 +20,14 @@ export default function PrivacyPolicy() {
             1. Introduction
           </Typography>
           <Typography variant="body1" sx={{ mb: 2 }}>
-            PropertyFlow is a real-estate dealer platform that allows dealers to connect their WhatsApp Business accounts through Meta to process WhatsApp buyer enquiries. This Privacy Policy explains how we collect, use, and protect your information when you use our services.
+            Bravik AI, operated by Bravik Technologies, is a real-estate dealer platform that allows dealers to connect their WhatsApp Business accounts through Meta to process WhatsApp buyer enquiries. This Privacy Policy explains how we collect, use, and protect your information when you use our services.
           </Typography>
 
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, mt: 4 }}>
             2. Information We Collect
           </Typography>
           <Typography variant="body1" sx={{ mb: 2 }}>
-            When you use PropertyFlow, we may process the following types of information:
+            When you use Bravik AI, we may process the following types of information:
           </Typography>
           <ul>
             <li>
@@ -48,7 +48,7 @@ export default function PrivacyPolicy() {
             3. How We Use Your Information
           </Typography>
           <Typography variant="body1" sx={{ mb: 2 }}>
-            We use the collected information exclusively to provide and improve the PropertyFlow service. Specifically, we use it to:
+            We use the collected information exclusively to provide and improve the Bravik AI service. Specifically, we use it to:
           </Typography>
           <ul>
             <li>

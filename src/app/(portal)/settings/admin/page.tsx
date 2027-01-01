@@ -16,7 +16,7 @@ import { getSystemSettings, updateSystemSettings } from "@/lib/api/settings";
 import { LEAD_TEMPERATURE_OPTIONS } from "@/lib/utils/constants";
 import type { LeadScoringRules, MatchingWeights, SystemSettings } from "@/lib/types";
 
-const ADMIN_KEY_STORAGE = "propflow_admin_key";
+const ADMIN_KEY_STORAGE = "bravik_admin_key";
 
 const DEFAULT_WEIGHTS: MatchingWeights = {
   budget: 30,
