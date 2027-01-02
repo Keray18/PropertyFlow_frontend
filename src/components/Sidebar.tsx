@@ -15,7 +15,7 @@ import PeopleIcon from "@mui/icons-material/People";
 import PersonIcon from "@mui/icons-material/Person";
 import MonitorHeartIcon from "@mui/icons-material/MonitorHeart";
 import SettingsIcon from "@mui/icons-material/Settings";
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import { BrandLogo } from "@/components/BrandLogo";
 import { usePathname, useRouter } from "next/navigation";
 import { NAV_ITEMS } from "@/lib/utils/constants";
 
@@ -42,11 +42,8 @@ export default function Sidebar({ mobileOpen, onMobileClose }: SidebarProps) {
   const drawerContent = (
     <Box sx={{ height: "100%", display: "flex", flexDirection: "column" }}>
       <Toolbar sx={{ px: 2.5, gap: 1.5 }}>
-        <WhatsAppIcon sx={{ color: "primary.main", fontSize: 32 }} />
         <Box>
-          <Typography variant="subtitle1" sx={{ fontWeight: 700, lineHeight: 1.2 }}>
-            Bravik AI
-          </Typography>
+          <BrandLogo height={30} />
           <Typography variant="caption" color="text.secondary">
             Dealer Portal
           </Typography>

@@ -9,7 +9,7 @@ import Drawer from "@mui/material/Drawer";
 import MenuIcon from "@mui/icons-material/Menu";
 import CloseIcon from "@mui/icons-material/Close";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
-import { BrandMark } from "./BrandMark";
+import { BrandLogo } from "@/components/BrandLogo";
 
 export default function LandingNavbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -24,11 +24,11 @@ export default function LandingNavbar() {
   }, []);
 
   const navLinks = [
-    { label: "Platform", href: "#platform" },
-    { label: "How It Works", href: "#how-it-works" },
-    { label: "The AI Advantage", href: "#ai-advantage" },
-    { label: "Why Bravik AI", href: "#why-bravik" },
-    { label: "FAQ", href: "#faq" },
+    { label: "Platform", href: "/#platform" },
+    { label: "How It Works", href: "/#how-it-works" },
+    { label: "The AI Advantage", href: "/#ai-advantage" },
+    { label: "Why Bravik AI", href: "/#why-bravik" },
+    { label: "FAQ", href: "/#faq" },
   ];
 
   return (
@@ -72,21 +72,7 @@ export default function LandingNavbar() {
             textDecoration: "none",
           }}
         >
-          <BrandMark size={38} />
-          <Box sx={{ display: "flex", flexDirection: "column" }}>
-            <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
-              <span
-                style={{
-                  fontSize: "1.28rem",
-                  fontWeight: 800,
-                  letterSpacing: "-0.03em",
-                  color: "#0e0f2e",
-                }}
-              >
-                Bravik <span style={{ color: "#4338ca" }}>AI</span>
-              </span>
-            </Box>
-          </Box>
+          <BrandLogo height={34} />
         </Link>
 
         {/* Desktop Nav Links */}
@@ -188,16 +174,7 @@ export default function LandingNavbar() {
               }}
             >
               <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
-                <BrandMark size={32} />
-                <span
-                  style={{
-                    fontSize: "1.15rem",
-                    fontWeight: 700,
-                    color: "#0e0f2e",
-                  }}
-                >
-                  Bravik <span style={{ color: "#4338ca" }}>AI</span>
-                </span>
+                <BrandLogo height={30} />
               </Box>
               <IconButton
                 onClick={() => setMobileOpen(false)}

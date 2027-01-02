@@ -1,0 +1,66 @@
+.main {
+  position: relative;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 120px 16px 64px;
+}
+
+.card {
+  background: var(--pf-bg-surface);
+  border: 1px solid var(--pf-border-subtle);
+  border-radius: var(--pf-radius-lg);
+  padding: 24px;
+  color: var(--pf-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.card h1,
+.card h2,
+.card h3 {
+  color: var(--pf-text-primary);
+}
+
+.card h2 {
+  font-size: 1.25rem;
+  margin: 32px 0 12px;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin: 20px 0 8px;
+}
+
+.card p,
+.card ul,
+.card ol {
+  margin: 0 0 12px;
+}
+
+.card ul,
+.card ol {
+  padding-left: 22px;
+}
+
+.card li {
+  margin-bottom: 6px;
+}
+
+.card a {
+  color: var(--pf-text-emerald);
+  text-decoration: underline;
+}
+
+.updated {
+  font-size: 0.85rem;
+}
+
+@media (min-width: 700px) {
+  .card {
+    padding: 48px;
+  }
+}
+
+/* The navbar only gains a background with JavaScript, so set one here. */
+.page > :first-child {
+  background-color: var(--pf-bg-base) !important;
+}

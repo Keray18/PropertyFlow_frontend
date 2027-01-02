@@ -8,7 +8,7 @@ import Typography from "@mui/material/Typography";
 import TextField from "@mui/material/TextField";
 import Button from "@mui/material/Button";
 import Alert from "@mui/material/Alert";
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import { BrandLogo } from "@/components/BrandLogo";
 import { sendOtp, verifyOtp } from "@/lib/api/auth";
 import { useRouter } from "next/navigation";
 
@@ -78,11 +78,8 @@ export default function LoginPage() {
       <Card sx={{ width: "100%", maxWidth: 420 }}>
         <CardContent sx={{ p: 4 }}>
           <Box sx={{ display: "flex", alignItems: "center", gap: 1.5, mb: 3 }}>
-            <WhatsAppIcon sx={{ color: "primary.main", fontSize: 36 }} />
             <Box>
-              <Typography variant="h5" sx={{ fontWeight: 700 }}>
-                Bravik AI
-              </Typography>
+              <BrandLogo height={40} />
               <Typography variant="body2" color="text.secondary">
                 Dealer Login
               </Typography>

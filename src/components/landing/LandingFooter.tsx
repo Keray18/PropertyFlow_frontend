@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Box from "@mui/material/Box";
-import { BrandMark } from "./BrandMark";
+import { BrandLogo } from "@/components/BrandLogo";
 
 export default function LandingFooter() {
   const currentYear = new Date().getFullYear();
@@ -40,17 +40,7 @@ export default function LandingFooter() {
                 mb: 2,
               }}
             >
-              <BrandMark size={34} />
-              <span
-                style={{
-                  fontSize: "1.25rem",
-                  fontWeight: 800,
-                  letterSpacing: "-0.03em",
-                  color: "#0e0f2e",
-                }}
-              >
-                Bravik <span style={{ color: "#4338ca" }}>AI</span>
-              </span>
+              <BrandLogo height={32} />
             </Box>
 
             <p
@@ -93,11 +83,11 @@ export default function LandingFooter() {
             </h4>
             <Box sx={{ display: "flex", flexDirection: "column", gap: 1.5 }}>
               {[
-                { label: "Platform Overview", href: "#platform" },
-                { label: "How It Works", href: "#how-it-works" },
-                { label: "The AI Advantage", href: "#ai-advantage" },
-                { label: "Why Bravik AI", href: "#why-bravik" },
-                { label: "Frequently Asked Questions", href: "#faq" },
+                { label: "Platform Overview", href: "/#platform" },
+                { label: "How It Works", href: "/#how-it-works" },
+                { label: "The AI Advantage", href: "/#ai-advantage" },
+                { label: "Why Bravik AI", href: "/#why-bravik" },
+                { label: "Frequently Asked Questions", href: "/#faq" },
               ].map((link) => (
                 <a
                   key={link.label}
@@ -171,6 +161,32 @@ export default function LandingFooter() {
               >
                 Privacy Policy
               </Link>
+              <Link
+                href="/terms"
+                style={{
+                  color: "#526072",
+                  fontSize: "0.88rem",
+                  textDecoration: "none",
+                  transition: "color 0.18s ease",
+                }}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "#0e0f2e")}
+                onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
+              >
+                Terms of Service
+              </Link>
+              <Link
+                href="/data-deletion"
+                style={{
+                  color: "#526072",
+                  fontSize: "0.88rem",
+                  textDecoration: "none",
+                  transition: "color 0.18s ease",
+                }}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "#0e0f2e")}
+                onMouseLeave={(e) => (e.currentTarget.style.color = "#526072")}
+              >
+                Data Deletion
+              </Link>
             </Box>
           </Box>
 
@@ -199,17 +215,25 @@ export default function LandingFooter() {
                 gap: "12px",
               }}
             >
-              <strong style={{ color: "#0e0f2e" }}>Bravik Technologies</strong>
+              <strong style={{ color: "#0e0f2e" }}>Bravik Technologies</strong>{" "}
               <span>
-                Park View Apartment Phase - 1,
+                LG-2, Park View Apartment Phase-1,{" "}
                 <br />
-                Gandhi Nagar, Ghaziabad
-              </span>
+                Gandhi Nagar, Ghaziabad,{" "}
+                <br />
+                Uttar Pradesh, Pin 201001
+              </span>{" "}
               <a
                 href="tel:+919650856160"
                 style={{ color: "#4338ca", textDecoration: "none" }}
               >
                 +91 96508 56160
+              </a>{" "}
+              <a
+                href="mailto:support@bravikprop.in"
+                style={{ color: "#4338ca", textDecoration: "none" }}
+              >
+                support@bravikprop.in
               </a>
             </address>
           </Box>
